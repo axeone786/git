@@ -1,0 +1,7 @@
+[project]
+name = "hello-world"
+version = "0.1.0"
+description = "My first Python program"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
