@@ -1,0 +1,76 @@
+# Venom Arena
+
+An original platform fighter inspired by fast arena brawlers. The lead fighter, V-Peak, uses poison blades, venom flasks, and toxic clouds.
+
+This project has two playable versions:
+
+- Browser version: open `index.html`.
+- Python version: run `python_game/venom_arena.py` with Pygame.
+
+## Browser Version
+
+Open `index.html` in Chrome, Safari, Edge, or VS Code Live Server.
+
+## Python Version
+
+In VS Code Terminal:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 python_game/venom_arena.py
+```
+
+You can also use VS Code's Run and Debug panel and choose **Run Python Venom Arena**.
+
+## Controls: Solo / Bot Match
+
+- Move: `A` / `D` or arrow keys.
+- Jump: `W`, `Up`, or `Space`.
+- Fast fall: `S` or `Down`.
+- Light attack: `J` or `Z`.
+- Special attack: `K` or `X`.
+- Dash: `L`, `C`, or `Shift`.
+- Ultimate: `U`.
+- Pause: `P`.
+- Restart round: `R`.
+
+## Controls: Local 2 Player
+
+Player 1:
+
+- Move: `A` / `D`.
+- Jump: `W` or `Space`.
+- Fast fall: `S`.
+- Light attack: `F`.
+- Special attack: `G`.
+- Dash: `H`.
+- Ultimate: `R`.
+
+Player 2:
+
+- Move: arrow keys.
+- Jump: `Up` or `Enter`.
+- Fast fall: `Down`.
+- Light attack: `J`.
+- Special attack: `K`.
+- Dash: `L` or right `Shift`.
+- Ultimate: `U`.
+
+The character select screen supports mouse clicks. Use the menu buttons to change mode, bot difficulty, and arena.
+
+## Code
+
+- `index.html`: starts the game.
+- `styles.css`: page layout and canvas presentation.
+- `game.js`: all gameplay, controls, character data, physics, effects, and drawing.
+- `python_game/venom_arena.py`: Python/Pygame version.
+
+## Share
+
+Fastest ways to share:
+
+- Send `venom-arena-download.zip` in Messages.
+- Push this folder to GitHub and send the repository link.
+- For the browser version, enable GitHub Pages and send the live page link.

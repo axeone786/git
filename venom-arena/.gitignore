@@ -1,0 +1,12 @@
+.DS_Store
+*.swp
+*.swo
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.spec
+venom-arena-download.zip
+

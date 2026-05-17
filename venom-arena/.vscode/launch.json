@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Python Venom Arena",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/python_game/venom_arena.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
+
