@@ -4,6 +4,8 @@ The full playable game is in `game.js`.
 
 - Character data starts near the top in `fighters`.
 - Extra fighter stats are applied in `statProfiles`.
+- Signature attacks and ultimates are applied in `moveProfiles`.
+- Story Mode uses `conquest`, `storyArena`, and the `startStory...` functions.
 - Keyboard controls are in `soloKeys`, `p1Keys`, and `p2Keys`.
 - Movement, jump buffering, dash, attacks, poison, and bot behavior are in the update functions.
 - Canvas drawing starts at `draw`, then branches into the arena, effects, HUD, and character renderers.

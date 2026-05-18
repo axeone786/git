@@ -409,7 +409,111 @@ const statProfiles = {
   zephyr: { range: 1.06, defense: 0.82, control: 1.36, meter: 1.05 }
 };
 
+const moveProfiles = {
+  vpeak: {
+    signature: { name: "Toxic Fang Flask", text: "Nox throws a venom flask that bursts into a poison cloud.", type: "poison", damage: 8, poison: 4.6, speed: 800, radius: 18, cloud: true },
+    ultimateMove: { name: "Venom Skyfall", text: "Venom blobs rain across the arena.", type: "rain", count: 16, damage: 8.5, poison: 4.6 }
+  },
+  astra: {
+    signature: { name: "Comet Script", text: "Astra fires a coded star that bends slightly in the air.", type: "star", damage: 8.5, speed: 900, radius: 16, wobble: 110 },
+    ultimateMove: { name: "Debug Minefield", text: "Astra's dashes drop armed mines for ten seconds.", type: "mineShift", duration: 10, mines: 4 }
+  },
+  forge: {
+    signature: { name: "Anvil Uppercut", text: "Pyroforge launches upward with a burning hammer hit.", type: "flare", damage: 13, knockX: 560, knockY: 760, lift: 710 },
+    ultimateMove: { name: "Furnace Overdrive", text: "Pyroforge maxes his stats and burns forward.", type: "overdrive", duration: 10, burst: 130 }
+  },
+  tide: {
+    signature: { name: "Undertow Ring", text: "Tide Zero sends a water ring that slows and shoves enemies.", type: "wave", damage: 7, speed: 650, radius: 28, drag: 0.42 },
+    ultimateMove: { name: "Zero Barrier", text: "A water force field knocks everyone away.", type: "field", duration: 6.5, radius: 178 }
+  },
+  volt: {
+    signature: { name: "Thunderline Dash", text: "Speed Demon darts forward with a lightning body check.", type: "bolt", damage: 9.2, dash: 1120, knockX: 710, knockY: 310 },
+    ultimateMove: { name: "Redline Storm", text: "Speed doubles while lightning bolts fire ahead.", type: "storm", duration: 8.5, bolts: 8 }
+  },
+  ember: {
+    signature: { name: "Ash-Cut Rising", text: "Ember Ronin slices upward through a flame arc.", type: "flare", damage: 11.5, knockX: 520, knockY: 690, lift: 650 },
+    ultimateMove: { name: "Ronin Ignition", text: "A focused fire stance boosts power and launch.", type: "overdrive", duration: 9, burst: 105 }
+  },
+  frost: {
+    signature: { name: "Glacier Shard", text: "Frost Vale fires a heavy ice shard that hits hard.", type: "star", damage: 9.6, speed: 760, radius: 18, knockX: 500, knockY: 390 },
+    ultimateMove: { name: "Cryo Dome", text: "A cold shield expands and throws enemies backward.", type: "field", duration: 7, radius: 190 }
+  },
+  shade: {
+    signature: { name: "Vanta Mark", text: "Shade Vanta sends a dark mark that sets up quick traps.", type: "star", damage: 7.8, speed: 950, radius: 14, wobble: 150 },
+    ultimateMove: { name: "Night Trap Protocol", text: "Shade's movement leaves shadow mines.", type: "mineShift", duration: 10, mines: 5 }
+  },
+  lotus: {
+    signature: { name: "Petal Venom", text: "Lotus Arc releases a floating poison petal.", type: "poison", damage: 7.2, poison: 4.2, speed: 720, radius: 20, cloud: true },
+    ultimateMove: { name: "Lotus Downpour", text: "Toxic petals fall from the sky.", type: "rain", count: 15, damage: 7.8, poison: 4.2 }
+  },
+  iron: {
+    signature: { name: "Metro Hammer", text: "Iron Howl lunges with a short, brutal hammer hit.", type: "flare", damage: 14.5, knockX: 640, knockY: 610, lift: 480 },
+    ultimateMove: { name: "Iron Riot Mode", text: "Armor and power spike for a heavy brawler rush.", type: "overdrive", duration: 11, burst: 120 }
+  },
+  prism: {
+    signature: { name: "Prism Needle", text: "Prism Lux shoots a sharp glass-light needle.", type: "star", damage: 7.4, speed: 1020, radius: 13, pierceGlow: true },
+    ultimateMove: { name: "Mirror Mine Spiral", text: "Prism dashes leave bright mirror mines.", type: "mineShift", duration: 10, mines: 6 }
+  },
+  echo: {
+    signature: { name: "Bassline Zap", text: "Echo Drift shocks forward on a soundwave beat.", type: "bolt", damage: 8.4, dash: 1160, knockX: 660, knockY: 280 },
+    ultimateMove: { name: "Echo Rush", text: "Echo accelerates and fires quick sonic sparks.", type: "storm", duration: 8, bolts: 7 }
+  },
+  lunar: {
+    signature: { name: "Moonwake", text: "Lunar Koi sends a smooth crescent wave.", type: "wave", damage: 6.8, speed: 610, radius: 30, drag: 0.5 },
+    ultimateMove: { name: "Lunar Shell", text: "A moon shield protects and knocks enemies away.", type: "field", duration: 6.8, radius: 182 }
+  },
+  blade: {
+    signature: { name: "Finch Dive", text: "Blade Finch cuts forward with a fast aerial dash.", type: "bolt", damage: 8.8, dash: 1080, knockX: 600, knockY: 360 },
+    ultimateMove: { name: "Skyblade Sprint", text: "Blade becomes faster and throws cutting sparks.", type: "storm", duration: 8, bolts: 6 }
+  },
+  quake: {
+    signature: { name: "Fault Uppercut", text: "Quake Unit cracks the floor with a vertical blast.", type: "flare", damage: 13.6, knockX: 500, knockY: 810, lift: 600 },
+    ultimateMove: { name: "Seismic Lockdown", text: "A shock field keeps enemies away.", type: "field", duration: 6, radius: 170 }
+  },
+  nova: {
+    signature: { name: "Solar Spear", text: "Nova Saint launches a hot spear of light.", type: "star", damage: 9, speed: 930, radius: 16, knockX: 590, knockY: 390 },
+    ultimateMove: { name: "Supernova Drive", text: "Nova flares into a temporary max-power state.", type: "overdrive", duration: 9.5, burst: 140 }
+  },
+  glitch: {
+    signature: { name: "Hex Packet", text: "Glitch Hex fires a jittering data bolt.", type: "star", damage: 7.6, speed: 980, radius: 15, wobble: 210 },
+    ultimateMove: { name: "Error Mine Loop", text: "Glitch dashes create unstable digital mines.", type: "mineShift", duration: 10, mines: 5 }
+  },
+  aurora: {
+    signature: { name: "Ribbon Wave", text: "Aurora Nyx throws a glowing ribbon of pressure.", type: "wave", damage: 6.9, speed: 680, radius: 29, drag: 0.46 },
+    ultimateMove: { name: "Aurora Guard", text: "A luminous guard ring knocks enemies back.", type: "field", duration: 6.5, radius: 176 }
+  },
+  reef: {
+    signature: { name: "Coral Surge", text: "Reef Breaker sends a coral wave across the floor.", type: "wave", damage: 7.4, speed: 590, radius: 31, drag: 0.48 },
+    ultimateMove: { name: "Reef Toxic Bloom", text: "Poison coral drops bloom from above.", type: "rain", count: 14, damage: 8, poison: 4 }
+  },
+  onyx: {
+    signature: { name: "Crown Breaker", text: "Onyx Crown swings a royal heavy strike.", type: "flare", damage: 15.2, knockX: 700, knockY: 570, lift: 430 },
+    ultimateMove: { name: "Royal Overdrive", text: "Onyx becomes a slow but terrifying power king.", type: "overdrive", duration: 11, burst: 120 }
+  },
+  pulse: {
+    signature: { name: "Mako Spark", text: "Pulse Mako blasts forward in a sharp bio-electric dash.", type: "bolt", damage: 8.2, dash: 1210, knockX: 630, knockY: 250 },
+    ultimateMove: { name: "Neon Speedline", text: "Pulse hits maximum speed and fires light bolts.", type: "storm", duration: 8.5, bolts: 8 }
+  },
+  spectra: {
+    signature: { name: "Ghost Lens", text: "Spectra Vale fires a pale lens that clips enemies.", type: "star", damage: 7.7, speed: 940, radius: 15, wobble: 90 },
+    ultimateMove: { name: "Specter Mine Veil", text: "Spectra dashes leave ghost mines behind.", type: "mineShift", duration: 10, mines: 5 }
+  },
+  cipher: {
+    signature: { name: "Code Venom", text: "Cipher Rex sends encrypted poison straight ahead.", type: "poison", damage: 7.6, poison: 4.4, speed: 790, radius: 17, cloud: true },
+    ultimateMove: { name: "Cipher Rain", text: "Encrypted venom falls in a tight pattern.", type: "rain", count: 13, damage: 8.2, poison: 4.4 }
+  },
+  magma: {
+    signature: { name: "Core Slam", text: "Magma Rook rises with molten armor and impact.", type: "flare", damage: 14, knockX: 570, knockY: 740, lift: 620 },
+    ultimateMove: { name: "Magma Crown Drive", text: "Magma's core overheats into max-power armor.", type: "overdrive", duration: 10.5, burst: 125 }
+  },
+  zephyr: {
+    signature: { name: "Gale Cutter", text: "Zephyr Nine throws a slicing wind crescent.", type: "wave", damage: 6.6, speed: 720, radius: 27, drag: 0.54 },
+    ultimateMove: { name: "Tailwind Rush", text: "Zephyr becomes extremely fast and fires wind bolts.", type: "storm", duration: 8, bolts: 7 }
+  }
+};
+
 for (const fighter of fighters) {
+  const moves = moveProfiles[fighter.id];
   fighter.stats = {
     range: 1,
     defense: 1,
@@ -418,7 +522,28 @@ for (const fighter of fighters) {
     ...fighter.stats,
     ...statProfiles[fighter.id]
   };
+  fighter.signature = moves.signature;
+  fighter.ultimateMove = moves.ultimateMove;
 }
+
+const conquest = {
+  id: "conquest",
+  name: "Conquest",
+  title: "Three-Crown Boss",
+  palette: {
+    primary: "#261424",
+    secondary: "#7c1f4f",
+    trim: "#ff315d",
+    accent: "#ffd86b",
+    dark: "#080309",
+    glow: "rgba(255, 49, 93, 0.62)"
+  },
+  stats: { speed: 470, jump: 835, weight: 1.45, power: 1.34, range: 1.22, defense: 1.4, control: 0.84, meter: 0.9 },
+  signature: { name: "Crown Command", text: "Conquest orders three fighters into the arena.", type: "summon" },
+  ultimateMove: { name: "Triad Dominion", text: "Conquest's arena has no falling and three one-life champions.", type: "dominion" },
+  variant: "crown",
+  bio: "Boss of the no-fall arena. His power is making you fight three one-life fighters at once."
+};
 
 const arenas = [
   {
@@ -475,6 +600,31 @@ const arenas = [
   }
 ];
 
+const storyArena = {
+  name: "Conquest Gate",
+  mood: "boss",
+  skyTop: "#100713",
+  skyMid: "#271329",
+  skyLow: "#07050a",
+  floor: "#271321",
+  accent: "#ff315d",
+  second: "#ffd86b",
+  notes: [73, 110, 146, 220],
+  platforms: [
+    { x: 52, y: FLOOR_Y, w: 1176, h: 42, kind: "main" },
+    { x: 165, y: 452, w: 240, h: 24, kind: "side" },
+    { x: 875, y: 452, w: 240, h: 24, kind: "side" },
+    { x: 474, y: 336, w: 332, h: 22, kind: "top" }
+  ]
+};
+
+const storyLines = [
+  { speaker: "Nox", text: "Conquest has locked the gate. No ledges. No escape routes." },
+  { speaker: "Conquest", text: "A single fighter is easy to break. I command three at once." },
+  { speaker: "Nox", text: "Then I break the command chain." },
+  { speaker: "Conquest", text: "Survive my triad, and I will remember your name." }
+];
+
 let platforms = arenas[0].platforms;
 
 const difficulties = [
@@ -491,11 +641,14 @@ let difficultyIndex = 1;
 let arenaIndex = 0;
 let player = null;
 let rival = null;
+let rivals = [];
 let projectiles = [];
 let clouds = [];
 let particles = [];
 let cards = [];
 let buttons = [];
+let storyLine = 0;
+let storyResult = "";
 let roundTime = 0;
 let globalTime = 0;
 let winner = null;
@@ -577,7 +730,7 @@ function updateMusic(dt) {
   if (!audioContext) return;
   musicTimer -= dt;
   if (musicTimer > 0) return;
-  const arena = arenas[arenaIndex];
+  const arena = currentArena();
   const notes = arena.notes;
   const note = notes[musicStep % notes.length];
   const accent = musicStep % 4 === 0;
@@ -585,6 +738,10 @@ function updateMusic(dt) {
   playTone(note * (musicStep % 3 === 0 ? 2 : 1.5), 0.08, arena.mood === "warm" ? "sawtooth" : "triangle", 0.018, 0.03);
   musicTimer = arena.mood === "storm" ? 0.24 : 0.29;
   musicStep += 1;
+}
+
+function currentArena() {
+  return gameMode === "story" && gameState !== "select" ? storyArena : arenas[arenaIndex];
 }
 
 function makeFighter(index, x, y, isBot) {
@@ -669,6 +826,37 @@ function inputFromKeys(bindings) {
   };
 }
 
+function activeRivals() {
+  if (gameMode === "story") {
+    return rivals.filter((fighter) => fighter && fighter.stocks > 0);
+  }
+  return rival ? [rival] : [];
+}
+
+function allCombatants() {
+  return [player, ...activeRivals()].filter(Boolean);
+}
+
+function enemiesFor(fighter) {
+  if (fighter === player) return activeRivals();
+  return player && player.stocks > 0 ? [player] : [];
+}
+
+function nearestOpponent(fighter) {
+  const enemies = enemiesFor(fighter);
+  let nearest = enemies[0] || null;
+  let best = Infinity;
+  for (const enemy of enemies) {
+    if (!enemy || enemy.respawnTimer > 0) continue;
+    const distance = Math.hypot(enemy.x - fighter.x, enemy.y - fighter.y);
+    if (distance < best) {
+      best = distance;
+      nearest = enemy;
+    }
+  }
+  return nearest;
+}
+
 function pickRival() {
   if (gameMode === "local") {
     rivalIndex = (selectedIndex + 1) % fighters.length;
@@ -687,6 +875,7 @@ function startMatch() {
   pickRival();
   player = makeFighter(selectedIndex, 390, 260, false);
   rival = makeFighter(rivalIndex, 890, 260, gameMode === "bot");
+  rivals = [];
   projectiles = [];
   clouds = [];
   particles = [];
@@ -702,10 +891,65 @@ function startMatch() {
   burst(890, 270, fighters[rivalIndex].palette.trim, 24, 4);
 }
 
+function startStoryIntro() {
+  ensureAudio();
+  gameMode = "story";
+  platforms = storyArena.platforms;
+  storyLine = 0;
+  storyResult = "";
+  projectiles = [];
+  clouds = [];
+  particles = [];
+  winner = null;
+  paused = false;
+  gameState = "storyIntro";
+  burst(WIDTH / 2, 300, conquest.palette.trim, 45, 4);
+}
+
+function startStoryBattle() {
+  ensureAudio();
+  gameMode = "story";
+  platforms = storyArena.platforms;
+  player = makeFighter(selectedIndex, 260, 260, false);
+  player.stocks = 3;
+  const bossTeamIds = ["onyx", "cipher", "magma", "shade", "quake"];
+  const bossTeam = bossTeamIds
+    .map((id) => fighters.findIndex((fighter) => fighter.id === id))
+    .filter((index) => index >= 0 && index !== selectedIndex)
+    .slice(0, 3);
+  while (bossTeam.length < 3) {
+    const next = (bossTeam.length * 4 + 3) % fighters.length;
+    if (next !== selectedIndex && !bossTeam.includes(next)) bossTeam.push(next);
+  }
+  rivals = bossTeam.map((index, slot) => {
+    const bot = makeFighter(index, 820 + slot * 120, 240 + slot * 20, true);
+    bot.stocks = 1;
+    bot.ultimateMeter = 75;
+    bot.facing = -1;
+    return bot;
+  });
+  rival = rivals[0];
+  projectiles = [];
+  clouds = [];
+  particles = [];
+  roundTime = 0;
+  musicTimer = 0;
+  musicStep = 0;
+  freeze = 0;
+  shake = 0;
+  winner = null;
+  storyResult = "";
+  paused = false;
+  gameState = "fight";
+  burst(player.x, player.y, player.character.palette.trim, 30, 4);
+  for (const bot of rivals) burst(bot.x, bot.y, bot.character.palette.trim, 24, 4);
+}
+
 function restartRound() {
   const current = selectedIndex;
   selectedIndex = current;
-  startMatch();
+  if (gameMode === "story") startStoryBattle();
+  else startMatch();
 }
 
 function backToSelect() {
@@ -727,10 +971,16 @@ function update(dt) {
     return;
   }
 
+  if (gameState === "storyIntro") {
+    updateStoryIntro(dt);
+    mouse.clicked = false;
+    return;
+  }
+
   if (gameState === "over") {
     updateParticles(dt);
     if (keyWasPressed(["Enter", "Space"])) {
-      startMatch();
+      restartRound();
     }
     if (keyWasPressed(["Escape", "Backspace"])) {
       backToSelect();
@@ -765,6 +1015,12 @@ function update(dt) {
   }
 
   roundTime += dt;
+  if (gameMode === "story") {
+    updateStoryFight(dt);
+    mouse.clicked = false;
+    return;
+  }
+
   const pInput = inputFromKeys(gameMode === "local" ? p1Keys : soloKeys);
   const rInput = gameMode === "local" ? inputFromKeys(p2Keys) : aiInput(rival, player, dt);
 
@@ -791,6 +1047,65 @@ function update(dt) {
   mouse.clicked = false;
 }
 
+function updateStoryIntro(dt) {
+  updateParticles(dt);
+  if (keyWasPressed(["Enter", "Space"]) || mouse.clicked) {
+    storyLine += 1;
+    if (storyLine >= storyLines.length) {
+      startStoryBattle();
+    } else {
+      burst(WIDTH / 2, 340, storyLine % 2 ? conquest.palette.trim : fighters[selectedIndex].palette.trim, 22, 2.8);
+    }
+  }
+  if (keyWasPressed(["Escape", "Backspace"])) {
+    backToSelect();
+  }
+}
+
+function updateStoryFight(dt) {
+  const pInput = inputFromKeys(soloKeys);
+  const enemies = activeRivals();
+  const target = nearestOpponent(player);
+
+  updateFighter(player, pInput, target, dt);
+  keepInStoryArena(player);
+
+  for (const bot of enemies) {
+    const input = aiInput(bot, player, dt);
+    updateFighter(bot, input, player, dt);
+    keepInStoryArena(bot);
+  }
+
+  for (const bot of enemies) {
+    resolveMelee(player, bot);
+    resolveMelee(bot, player);
+  }
+  updateProjectiles(dt);
+  updateClouds(dt);
+  updateParticles(dt);
+  checkStoryDefeat(player);
+  for (const bot of enemies) checkStoryDefeat(bot);
+
+  if (shake > 0) {
+    shake = Math.max(0, shake - dt * 16);
+  }
+
+  if (player.stocks <= 0) {
+    winner = { character: conquest, x: WIDTH / 2, y: 300 };
+    storyResult = "Conquest controls the gate.";
+    gameState = "over";
+    burst(WIDTH / 2, 310, conquest.palette.trim, 90, 6);
+    return;
+  }
+
+  if (activeRivals().length === 0) {
+    winner = player;
+    storyResult = "Conquest retreats. The gate is yours.";
+    gameState = "over";
+    burst(player.x, player.y - 40, player.character.palette.trim, 90, 7);
+  }
+}
+
 function updateSelect() {
   if (keyWasPressed(["ArrowRight", "KeyD"])) {
     selectedIndex = (selectedIndex + 1) % fighters.length;
@@ -801,15 +1116,16 @@ function updateSelect() {
     burst(590, 360, fighters[selectedIndex].palette.trim, 14, 2);
   }
   if (keyWasPressed(["Enter", "Space"])) {
-    startMatch();
+    if (gameMode === "story") startStoryIntro();
+    else startMatch();
   }
   if (keyWasPressed(["KeyM"])) {
-    gameMode = gameMode === "bot" ? "local" : "bot";
+    gameMode = gameMode === "bot" ? "local" : gameMode === "local" ? "story" : "bot";
   }
-  if (keyWasPressed(["KeyB"])) {
+  if (keyWasPressed(["KeyB"]) && gameMode !== "story") {
     difficultyIndex = (difficultyIndex + 1) % difficulties.length;
   }
-  if (keyWasPressed(["KeyN"])) {
+  if (keyWasPressed(["KeyN"]) && gameMode !== "story") {
     arenaIndex = (arenaIndex + 1) % arenas.length;
     platforms = arenas[arenaIndex].platforms;
   }
@@ -821,15 +1137,16 @@ function updateSelect() {
     }
     const button = buttons.find((item) => pointInRect(mouse.x, mouse.y, item));
     if (button && button.action === "start") {
-      startMatch();
+      if (gameMode === "story") startStoryIntro();
+      else startMatch();
     }
     if (button && button.action === "mode") {
-      gameMode = gameMode === "bot" ? "local" : "bot";
+      gameMode = gameMode === "bot" ? "local" : gameMode === "local" ? "story" : "bot";
     }
-    if (button && button.action === "difficulty") {
+    if (button && button.action === "difficulty" && gameMode !== "story") {
       difficultyIndex = (difficultyIndex + 1) % difficulties.length;
     }
-    if (button && button.action === "arena") {
+    if (button && button.action === "arena" && gameMode !== "story") {
       arenaIndex = (arenaIndex + 1) % arenas.length;
       platforms = arenas[arenaIndex].platforms;
     }
@@ -999,7 +1316,7 @@ function updateFighter(f, input, opponent, dt) {
 
   if (f.forceField > 0 && opponent && opponent.respawnTimer <= 0) {
     const distance = Math.hypot(opponent.x - f.x, opponent.y - f.y);
-    if (distance < 165 * statValue(char, "range") && f.fieldHitCooldown <= 0) {
+    if (distance < (f.fieldRadius || 165) * statValue(char, "range") && f.fieldHitCooldown <= 0) {
       const direction = Math.sign(opponent.x - f.x || f.facing);
       opponent.vx = direction * (720 + opponent.damage * 4);
       opponent.vy = -360 - opponent.damage * 1.2;
@@ -1102,64 +1419,71 @@ function dropMine(f) {
 }
 
 function startUltimate(f, opponent) {
+  const move = f.character.ultimateMove || { type: f.character.ultimate, name: f.character.ultimate };
+  const target = opponent || nearestOpponent(f) || f;
   f.ultimateMeter = 0;
   f.ultimateCooldown = 1.2;
   f.ultimateFlash = 1.1;
   freeze = Math.max(freeze, 0.08);
   shake = Math.max(shake, 16);
 
-  if (f.character.ultimate === "venomRain") {
-    for (let i = 0; i < 14; i += 1) {
-      const x = clamp(opponent.x + rand(-420, 420), 80, WIDTH - 80);
+  if (move.type === "rain" || f.character.ultimate === "venomRain") {
+    const count = move.count || 14;
+    for (let i = 0; i < count; i += 1) {
+      const x = clamp(target.x + rand(-420, 420), 80, WIDTH - 80);
       projectiles.push({
         type: "venomBlob",
         owner: f,
+        moveName: move.name,
         x,
-        y: -60 - i * 34,
+        y: -60 - i * 32,
         vx: rand(-35, 35),
         vy: rand(560, 760),
         r: rand(18, 28),
         life: 3.2,
-        damage: 8,
+        damage: move.damage || 8,
+        poison: move.poison || 4.2,
         color: f.character.palette.trim
       });
     }
     burst(f.x, f.y - 70, f.character.palette.trim, 80, 6.5);
   }
 
-  if (f.character.ultimate === "mineShift") {
-    f.mineMode = 10;
+  if (move.type === "mineShift" || f.character.ultimate === "mineShift") {
+    f.mineMode = move.duration || 10;
     f.mineDropCooldown = 0;
-    for (let i = 0; i < 3; i += 1) dropMine(f);
+    for (let i = 0; i < (move.mines || 3); i += 1) dropMine(f);
     trail(f.x, f.y - 20, f.character.palette.trim, 48);
   }
 
-  if (f.character.ultimate === "overdrive") {
-    f.overdrive = 10;
+  if (move.type === "overdrive" || f.character.ultimate === "overdrive") {
+    f.overdrive = move.duration || 10;
     f.vx += f.facing * 320;
     f.vy = Math.min(f.vy, -220);
-    burst(f.x, f.y - 40, f.character.palette.trim, 120, 7);
+    burst(f.x, f.y - 40, f.character.palette.trim, move.burst || 120, 7);
   }
 
-  if (f.character.ultimate === "forceField") {
-    f.forceField = 6;
+  if (move.type === "field" || f.character.ultimate === "forceField") {
+    f.forceField = move.duration || 6;
+    f.fieldRadius = move.radius || 165;
     f.invuln = Math.max(f.invuln, 0.35);
     burst(f.x, f.y - 20, f.character.palette.trim, 90, 5);
   }
 
-  if (f.character.ultimate === "stormSprint") {
-    f.speedMode = 8;
-    for (let i = 0; i < 7; i += 1) {
+  if (move.type === "storm" || f.character.ultimate === "stormSprint") {
+    f.speedMode = move.duration || 8;
+    for (let i = 0; i < (move.bolts || 7); i += 1) {
       projectiles.push({
         type: "lightning",
         owner: f,
+        moveName: move.name,
         x: f.x + f.facing * (45 + i * 26),
         y: f.y - 60 + i * 14,
         vx: f.facing * (900 + i * 70),
         vy: rand(-80, 80),
         r: 16,
         life: 0.92,
-        damage: 7,
+        damage: move.damage || 7,
         color: f.character.palette.trim
       });
     }
@@ -1169,72 +1493,81 @@ function startUltimate(f, opponent) {
 
 function startSpecial(f, opponent) {
   const char = f.character;
+  const move = char.signature || { type: char.special, name: char.special };
+  const target = opponent || nearestOpponent(f);
   const range = statValue(char, "range");
   const control = statValue(char, "control");
   f.specialTimer = 0.28;
-  f.specialCooldown = 1.18 / control;
+  f.specialCooldown = (move.cooldown || 1.18) / control;
 
-  if (char.special === "poison") {
+  if (move.type === "poison") {
     projectiles.push({
       type: "poison",
       owner: f,
+      moveName: move.name,
       x: f.x + f.facing * 44,
       y: f.y - 24,
-      vx: f.facing * 760 * range,
+      vx: f.facing * (move.speed || 760) * range,
       vy: -80,
-      r: 14 + 2 * range,
+      r: (move.radius || 15) + 2 * range,
       life: 1.02 + 0.14 * range,
-      damage: 7,
+      damage: move.damage || 7,
+      poison: move.poison || 3.8,
       color: char.palette.trim
     });
     puff(f.x + f.facing * 40, f.y - 26, char.palette.trim, 13);
   }
 
-  if (char.special === "star") {
+  if (move.type === "star") {
     projectiles.push({
       type: "star",
       owner: f,
+      moveName: move.name,
       x: f.x + f.facing * 44,
       y: f.y - 34,
-      vx: f.facing * 870 * range,
-      vy: Math.sin(globalTime * 5) * 80,
-      r: 13 + 2 * range,
+      vx: f.facing * (move.speed || 870) * range,
+      vy: Math.sin(globalTime * 5) * (move.wobble || 80),
+      r: (move.radius || 14) + 2 * range,
       life: 0.86 + 0.12 * range,
-      damage: 8,
+      damage: move.damage || 8,
+      knockX: move.knockX || 560,
+      knockY: move.knockY || 340,
       color: char.palette.trim
     });
     trail(f.x, f.y - 26, char.palette.trim, 18);
   }
 
-  if (char.special === "flare") {
-    f.vy = Math.min(f.vy, -680);
+  if (move.type === "flare") {
+    f.vy = Math.min(f.vy, -(move.lift || 680));
     f.vx += f.facing * 220;
     const hitbox = { x: f.x + f.facing * 38 * range, y: f.y - 54, w: 98 + 26 * range, h: 134 };
-    specialHit(f, opponent, hitbox, 12, 520, 720, 0);
+    if (target) specialHit(f, target, hitbox, move.damage || 12, move.knockX || 520, move.knockY || 720, 0);
     burst(f.x + f.facing * 42, f.y - 38, char.palette.trim, 34, 5);
   }
 
-  if (char.special === "wave") {
+  if (move.type === "wave") {
     projectiles.push({
       type: "wave",
       owner: f,
+      moveName: move.name,
       x: f.x + f.facing * 46,
       y: f.y + 10,
-      vx: f.facing * 620 * range,
+      vx: f.facing * (move.speed || 620) * range,
       vy: 0,
-      r: 21 + 4 * range,
+      r: (move.radius || 24) + 4 * range,
       life: 1.08 + 0.16 * range,
-      damage: 6.5,
+      damage: move.damage || 6.5,
+      drag: move.drag || 0.55,
       color: char.palette.trim
     });
     puff(f.x + f.facing * 36, f.y + 16, char.palette.trim, 18);
   }
 
-  if (char.special === "bolt") {
-    f.vx = f.facing * 1040 * control;
+  if (move.type === "bolt") {
+    f.vx = f.facing * (move.dash || 1040) * control;
     f.invuln = Math.max(f.invuln, 0.1);
     const hitbox = { x: f.x + f.facing * 64 * range, y: f.y - 26, w: 116 + 24 * range, h: 82 };
-    specialHit(f, opponent, hitbox, 9, 650, 300, 0);
+    if (target) specialHit(f, target, hitbox, move.damage || 9, move.knockX || 650, move.knockY || 300, 0);
     trail(f.x, f.y - 8, char.palette.trim, 32);
   }
 }
@@ -1306,13 +1639,13 @@ function updateProjectiles(dt) {
       }
     }
 
-    const target = p.owner === player ? rival : player;
-    if (target.respawnTimer <= 0 && circleFighterHit(p, target)) {
+    const target = enemiesFor(p.owner).find((enemy) => enemy.respawnTimer <= 0 && circleFighterHit(p, enemy));
+    if (target) {
       if (p.type === "poison") {
-        applyProjectileHit(p, target, 540, 260, 3.8);
+        applyProjectileHit(p, target, p.knockX || 540, p.knockY || 260, p.poison || 3.8);
         makeCloud(p.x, p.y, p.owner);
       } else if (p.type === "venomBlob") {
-        applyProjectileHit(p, target, 620, 420, 4.2);
+        applyProjectileHit(p, target, p.knockX || 620, p.knockY || 420, p.poison || 4.2);
         makeCloud(p.x, p.y, p.owner);
       } else if (p.type === "mine") {
         if (p.armed > 0) continue;
@@ -1322,10 +1655,10 @@ function updateProjectiles(dt) {
         applyProjectileHit(p, target, 650, 260, 0);
         trail(p.x, p.y, p.color, 18);
       } else if (p.type === "star") {
-        applyProjectileHit(p, target, 560, 340, 0);
+        applyProjectileHit(p, target, p.knockX || 560, p.knockY || 340, 0);
       } else if (p.type === "wave") {
         applyProjectileHit(p, target, 430, 210, 0);
-        target.vx *= 0.55;
+        target.vx *= p.drag || 0.55;
       }
       projectiles.splice(i, 1);
       continue;
@@ -1368,7 +1701,7 @@ function updateClouds(dt) {
     const cloud = clouds[i];
     cloud.life -= dt;
     cloud.pulse += dt * 4;
-    for (const f of [player, rival]) {
+    for (const f of allCombatants()) {
       if (f === cloud.owner || f.respawnTimer > 0) continue;
       const distance = Math.hypot(f.x - cloud.x, f.y - cloud.y);
       if (distance < cloud.r + 34 && f.cloudTouchCooldown <= 0) {
@@ -1388,6 +1721,10 @@ function updateClouds(dt) {
 
 function checkBlastZones(f) {
   if (f.respawnTimer > 0) return;
+  if (gameMode === "story") {
+    keepInStoryArena(f);
+    return;
+  }
   if (f.y > HEIGHT + 210 || f.x < -260 || f.x > WIDTH + 260) {
     f.stocks -= 1;
     burst(clamp(f.x, 60, WIDTH - 60), clamp(f.y, 80, HEIGHT - 80), f.character.palette.trim, 40, 6);
@@ -1403,10 +1740,57 @@ function checkBlastZones(f) {
       f.overdrive = 0;
       f.speedMode = 0;
       f.forceField = 0;
+      f.fieldRadius = 0;
       f.respawnTimer = 0.8;
       f.invuln = 1.8;
       f.stun = 0;
     }
+  }
+}
+
+function keepInStoryArena(f) {
+  const leftWall = 76;
+  const rightWall = WIDTH - 76;
+  if (f.x < leftWall) {
+    f.x = leftWall;
+    f.vx = Math.abs(f.vx) * 0.35;
+  }
+  if (f.x > rightWall) {
+    f.x = rightWall;
+    f.vx = -Math.abs(f.vx) * 0.35;
+  }
+  if (f.y > FLOOR_Y - f.h / 2 + 6) {
+    f.y = FLOOR_Y - f.h / 2;
+    f.vy = 0;
+    f.onGround = true;
+    f.jumps = 2;
+    f.coyote = 0.13;
+  }
+}
+
+function checkStoryDefeat(f) {
+  if (f.respawnTimer > 0 || f.stocks <= 0) return;
+  if (f === player) {
+    if (f.damage >= 210) {
+      f.stocks -= 1;
+      burst(f.x, f.y - 40, f.character.palette.trim, 60, 6);
+      if (f.stocks > 0) {
+        f.x = f.spawnX;
+        f.y = 170;
+        f.vx = 0;
+        f.vy = 0;
+        f.damage = 0;
+        f.poison = 0;
+        f.respawnTimer = 0.9;
+        f.invuln = 1.8;
+      }
+    }
+    return;
+  }
+  if (f.damage >= 125) {
+    f.stocks = 0;
+    f.respawnTimer = 999;
+    burst(f.x, f.y - 30, f.character.palette.trim, 70, 7);
   }
 }
 
@@ -1499,6 +1883,11 @@ function draw() {
 
   if (gameState === "select") {
     drawSelect();
+  } else if (gameState === "storyIntro") {
+    drawArena();
+    drawArenaForeground();
+    drawParticles();
+    drawStoryIntro();
   } else {
     drawArena();
     drawArenaForeground();
@@ -1506,7 +1895,7 @@ function draw() {
     drawProjectiles();
     drawParticles();
     drawFighter(player);
-    drawFighter(rival);
+    for (const bot of activeRivals()) drawFighter(bot);
     drawHud();
     if (paused) drawPause();
     if (gameState === "over") drawOver();
@@ -1516,7 +1905,7 @@ function draw() {
 }
 
 function drawBackground() {
-  const arena = arenas[arenaIndex];
+  const arena = currentArena();
   const sky = ctx.createLinearGradient(0, 0, 0, HEIGHT);
   sky.addColorStop(0, arena.skyTop);
   sky.addColorStop(0.32, arena.skyMid);
@@ -1694,7 +2083,7 @@ function drawArenaSetPieces(arena) {
 }
 
 function drawArenaForeground() {
-  const arena = arenas[arenaIndex];
+  const arena = currentArena();
   ctx.save();
   ctx.globalAlpha = 0.38;
   const haze = ctx.createLinearGradient(0, 250, 0, FLOOR_Y + 90);
@@ -2007,12 +2396,12 @@ function drawFighter(f) {
     ctx.strokeStyle = f.character.palette.trim;
     ctx.lineWidth = 7;
     ctx.beginPath();
-    ctx.arc(0, -24, 155 + Math.sin(globalTime * 6) * 7, 0, Math.PI * 2);
+    ctx.arc(0, -24, (f.fieldRadius || 155) + Math.sin(globalTime * 6) * 7, 0, Math.PI * 2);
     ctx.stroke();
     ctx.lineWidth = 2;
     ctx.strokeStyle = "#ffffff";
     ctx.beginPath();
-    ctx.arc(0, -24, 120, Math.PI * 0.1, Math.PI * 1.28);
+    ctx.arc(0, -24, (f.fieldRadius || 155) * 0.74, Math.PI * 0.1, Math.PI * 1.28);
     ctx.stroke();
     ctx.restore();
   }
@@ -2628,6 +3017,14 @@ function drawVariantFighter(f) {
     drawArmorPanel([[32, -86], [64, -74], [34, -63]], rgba(p.trim, 0.55), "rgba(0,0,0,0.35)", 2);
   } else if (variant === "fin") {
     drawArmorPanel([[0, -124], [15, -92], [0, -82], [-15, -92]], p.trim, "rgba(0,0,0,0.45)", 2);
+  } else if (variant === "crown") {
+    drawArmorPanel([[-30, -98], [-18, -124], [-6, -100], [0, -130], [8, -100], [20, -124], [32, -98]], p.trim, "rgba(0,0,0,0.55)", 2);
+    ctx.fillStyle = p.accent;
+    ctx.beginPath();
+    ctx.arc(0, -116, 4, 0, Math.PI * 2);
+    ctx.arc(-20, -110, 3, 0, Math.PI * 2);
+    ctx.arc(20, -110, 3, 0, Math.PI * 2);
+    ctx.fill();
   } else {
     ctx.strokeStyle = p.trim;
     ctx.lineWidth = 4;
@@ -2898,21 +3295,67 @@ function drawSignatureDetails(character) {
 
 function drawHud() {
   drawPlayerPanel(28, 24, player, gameMode === "local" ? "P1" : "YOU");
-  drawPlayerPanel(WIDTH - 418, 24, rival, gameMode === "local" ? "P2" : "RIVAL");
+  if (gameMode === "story") {
+    drawConquestPanel(WIDTH - 418, 24);
+  } else {
+    drawPlayerPanel(WIDTH - 418, 24, rival, gameMode === "local" ? "P2" : "RIVAL");
+  }
 
   ctx.save();
   ctx.textAlign = "center";
   ctx.shadowBlur = 18;
-  ctx.shadowColor = rgba(arenas[arenaIndex].second, 0.5);
+  ctx.shadowColor = rgba(currentArena().second, 0.5);
   ctx.fillStyle = "rgba(5, 8, 13, 0.78)";
   roundRect(WIDTH / 2 - 92, 22, 184, 48, 8);
   ctx.fill();
   ctx.shadowBlur = 0;
-  ctx.strokeStyle = rgba(arenas[arenaIndex].second, 0.45);
+  ctx.strokeStyle = rgba(currentArena().second, 0.45);
   ctx.stroke();
   ctx.fillStyle = "#f6fbff";
   ctx.font = "700 22px system-ui, sans-serif";
   ctx.fillText(formatTime(roundTime), WIDTH / 2, 54);
+  ctx.restore();
+}
+
+function drawConquestPanel(x, y) {
+  const p = conquest.palette;
+  const remaining = activeRivals().length;
+  ctx.save();
+  ctx.shadowBlur = 22;
+  ctx.shadowColor = rgba(p.trim, 0.35);
+  const panelGrad = ctx.createLinearGradient(x, y, x + 390, y + 86);
+  panelGrad.addColorStop(0, "rgba(11, 5, 13, 0.94)");
+  panelGrad.addColorStop(0.58, "rgba(35, 12, 31, 0.78)");
+  panelGrad.addColorStop(1, rgba(p.trim, 0.2));
+  ctx.fillStyle = panelGrad;
+  roundRect(x, y, 390, 86, 8);
+  ctx.fill();
+  ctx.shadowBlur = 0;
+  ctx.strokeStyle = p.trim;
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+  ctx.fillStyle = p.primary;
+  roundRect(x + 12, y + 13, 58, 58, 8);
+  ctx.fill();
+  ctx.save();
+  ctx.translate(x + 41, y + 67);
+  ctx.scale(0.34, 0.34);
+  drawCharacterSprite({ character: conquest, poison: 0, attackTimer: 0, invuln: 0, respawnTimer: 0, h: 112 });
+  ctx.restore();
+  ctx.fillStyle = "#a8b9c9";
+  ctx.font = "800 12px system-ui, sans-serif";
+  ctx.fillText("BOSS", x + 86, y + 24);
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "900 24px system-ui, sans-serif";
+  ctx.fillText("CONQUEST", x + 86, y + 50);
+  ctx.fillStyle = p.trim;
+  ctx.font = "900 26px system-ui, sans-serif";
+  ctx.textAlign = "right";
+  ctx.fillText(`${remaining}/3`, x + 364, y + 50);
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#a8b9c9";
+  ctx.font = "800 10px system-ui, sans-serif";
+  ctx.fillText("ONE-LIFE FIGHTERS LEFT", x + 168, y + 70);
   ctx.restore();
 }
 
@@ -2984,6 +3427,62 @@ function drawPause() {
   ctx.restore();
 }
 
+function drawStoryIntro() {
+  const line = storyLines[storyLine] || storyLines[storyLines.length - 1];
+  const speakerColor = line.speaker === "Conquest" ? conquest.palette.trim : fighters[selectedIndex].palette.trim;
+  buttons = [{ x: WIDTH / 2 - 98, y: 586, w: 196, h: 54, label: "CONTINUE", action: "storyNext" }];
+
+  ctx.save();
+  ctx.textAlign = "center";
+  ctx.globalCompositeOperation = "screen";
+  const glow = ctx.createRadialGradient(WIDTH / 2, 250, 30, WIDTH / 2, 280, 430);
+  glow.addColorStop(0, rgba(conquest.palette.trim, 0.22));
+  glow.addColorStop(1, "rgba(0,0,0,0)");
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, WIDTH, HEIGHT);
+  ctx.restore();
+
+  ctx.save();
+  ctx.translate(338, 424);
+  ctx.scale(1.25, 1.25);
+  drawCharacterSprite({ character: fighters[selectedIndex], poison: 0, attackTimer: 0, invuln: 0, respawnTimer: 0, h: 112 });
+  ctx.restore();
+
+  ctx.save();
+  ctx.translate(930, 420);
+  ctx.scale(-1.45, 1.45);
+  drawCharacterSprite({ character: conquest, poison: 0, attackTimer: 0, invuln: 0, respawnTimer: 0, h: 112 });
+  ctx.restore();
+
+  ctx.save();
+  ctx.fillStyle = "rgba(5, 8, 13, 0.86)";
+  roundRect(166, 482, 948, 88, 8);
+  ctx.fill();
+  ctx.strokeStyle = speakerColor;
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+  ctx.fillStyle = speakerColor;
+  ctx.font = "900 18px system-ui, sans-serif";
+  ctx.fillText(line.speaker.toUpperCase(), 194, 514);
+  ctx.fillStyle = "#f6fbff";
+  ctx.font = "800 24px system-ui, sans-serif";
+  wrapText(line.text, 194, 546, 870, 28);
+
+  const button = buttons[0];
+  const hover = pointInRect(mouse.x, mouse.y, button);
+  ctx.fillStyle = hover ? speakerColor : "rgba(7, 12, 19, 0.86)";
+  roundRect(button.x, button.y, button.w, button.h, 8);
+  ctx.fill();
+  ctx.strokeStyle = speakerColor;
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+  ctx.textAlign = "center";
+  ctx.fillStyle = hover ? "#08090d" : "#ffffff";
+  ctx.font = "900 17px system-ui, sans-serif";
+  ctx.fillText(button.label, button.x + button.w / 2, button.y + 34);
+  ctx.restore();
+}
+
 function drawOver() {
   ctx.save();
   ctx.fillStyle = "rgba(3, 8, 12, 0.62)";
@@ -2997,7 +3496,7 @@ function drawOver() {
   ctx.shadowBlur = 0;
   ctx.fillStyle = "#f6fbff";
   ctx.font = "700 24px system-ui, sans-serif";
-  ctx.fillText(winner === player ? "Clean victory." : "The rival takes the round.", WIDTH / 2, 294);
+  ctx.fillText(storyResult || (winner === player ? "Clean victory." : "The rival takes the round."), WIDTH / 2, 294);
 
   buttons = [
     { x: WIDTH / 2 - 190, y: 350, w: 170, h: 58, label: "REMATCH", action: "again" },
@@ -3077,6 +3576,14 @@ function drawSelect() {
   ctx.fillStyle = "#b8cbda";
   ctx.font = "600 17px system-ui, sans-serif";
   wrapText(selected.bio, panelX + 28, panelY + 133, 270, 27);
+  ctx.fillStyle = selected.palette.trim;
+  ctx.font = "900 12px system-ui, sans-serif";
+  ctx.fillText("SIGNATURE", panelX + 30, panelY + 178);
+  ctx.fillText("ULTIMATE", panelX + 30, panelY + 198);
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "800 14px system-ui, sans-serif";
+  ctx.fillText(selected.signature.name, panelX + 118, panelY + 178);
+  ctx.fillText(selected.ultimateMove.name, panelX + 118, panelY + 198);
   drawStat(panelX + 30, panelY + 212, "SPD", selected.stats.speed / 620, selected.palette.trim);
   drawStat(panelX + 30, panelY + 236, "AIR", selected.stats.jump / 965, selected.palette.trim);
   drawStat(panelX + 30, panelY + 260, "POW", selected.stats.power / 1.3, selected.palette.trim);
@@ -3086,10 +3593,11 @@ function drawSelect() {
   drawStat(panelX + 30, panelY + 356, "ULT", selected.stats.meter / 1.24, selected.palette.trim);
   ctx.restore();
 
+  const modeLabel = gameMode === "bot" ? "BOT" : gameMode === "local" ? "2 PLAYERS" : "STORY";
   const optionButtons = [
-    { x: WIDTH - 370, y: 180, w: 260, h: 46, label: `MODE: ${gameMode === "bot" ? "BOT" : "2 PLAYERS"}`, action: "mode" },
-    { x: WIDTH - 370, y: 240, w: 260, h: 46, label: `BOT: ${difficulties[difficultyIndex].name}`, action: "difficulty" },
-    { x: WIDTH - 370, y: 300, w: 260, h: 46, label: `ARENA: ${arenas[arenaIndex].name}`, action: "arena" }
+    { x: WIDTH - 370, y: 180, w: 260, h: 46, label: `MODE: ${modeLabel}`, action: "mode" },
+    { x: WIDTH - 370, y: 240, w: 260, h: 46, label: gameMode === "story" ? "BOSS: CONQUEST" : `BOT: ${difficulties[difficultyIndex].name}`, action: "difficulty" },
+    { x: WIDTH - 370, y: 300, w: 260, h: 46, label: gameMode === "story" ? "ARENA: CONQUEST GATE" : `ARENA: ${arenas[arenaIndex].name}`, action: "arena" }
   ];
   for (const option of optionButtons) {
     buttons.push(option);
@@ -3108,7 +3616,7 @@ function drawSelect() {
     ctx.restore();
   }
 
-  const startButton = { x: WIDTH - 310, y: 430, w: 196, h: 62, label: "START", action: "start" };
+  const startButton = { x: WIDTH - 310, y: 430, w: 196, h: 62, label: gameMode === "story" ? "STORY" : "START", action: "start" };
   buttons.push(startButton);
   ctx.save();
   const hover = pointInRect(mouse.x, mouse.y, startButton);

@@ -12,6 +12,8 @@ This project has two playable versions:
 Open `index.html` in Chrome, Safari, Edge, or VS Code Live Server.
 
 The browser version now has 25 fighters total: the original 5 plus 20 new characters. Fighters have varied speed, air, power, range, defense, control, and ultimate-charge stats.
+Every fighter has a named signature attack and named ultimate. See `MOVES.md` for the full roster list.
+Story Mode adds Conquest, a boss whose arena has no falling and sends three one-life fighters at you at once.
 
 ## Python Version
 
@@ -67,6 +69,7 @@ The character select screen supports mouse clicks. Use the menu buttons to chang
 - `index.html`: starts the game.
 - `styles.css`: page layout and canvas presentation.
 - `game.js`: all gameplay, controls, character data, physics, effects, and drawing.
+- `MOVES.md`: the signature attack and ultimate list for every fighter.
 - `python_game/venom_arena.py`: Python/Pygame version.
 
 ## Share
