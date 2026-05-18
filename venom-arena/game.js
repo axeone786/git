@@ -158,8 +158,267 @@ const fighters = [
     special: "bolt",
     ultimate: "stormSprint",
     bio: "Lightning bolts, doubled speed, fearless chases."
+  },
+  {
+    id: "ember",
+    name: "Ember Ronin",
+    title: "Ash Duelist",
+    palette: { primary: "#3a1819", secondary: "#d94f35", trim: "#ffb44d", accent: "#fff1a8", dark: "#140809", glow: "rgba(255, 180, 77, 0.56)" },
+    stats: { speed: 505, jump: 850, weight: 1.06, power: 1.12 },
+    special: "flare",
+    ultimate: "overdrive",
+    variant: "horn",
+    bio: "Blade-fast fire pressure and brutal corner bursts."
+  },
+  {
+    id: "frost",
+    name: "Frost Vale",
+    title: "Cryo Sentinel",
+    palette: { primary: "#153044", secondary: "#6bb9e9", trim: "#d7fbff", accent: "#91f4ff", dark: "#071119", glow: "rgba(145, 244, 255, 0.52)" },
+    stats: { speed: 470, jump: 840, weight: 1.14, power: 1.02 },
+    special: "wave",
+    ultimate: "forceField",
+    variant: "crest",
+    bio: "Heavy ice control, safe spacing, armored patience."
+  },
+  {
+    id: "shade",
+    name: "Shade Vanta",
+    title: "Night Agent",
+    palette: { primary: "#191827", secondary: "#4e486d", trim: "#c59cff", accent: "#f1dcff", dark: "#07070d", glow: "rgba(197, 156, 255, 0.52)" },
+    stats: { speed: 590, jump: 925, weight: 0.9, power: 0.93 },
+    special: "star",
+    ultimate: "mineShift",
+    variant: "visor",
+    bio: "Fast silent angles, traps, and sharp punish windows."
+  },
+  {
+    id: "lotus",
+    name: "Lotus Arc",
+    title: "Petal Monk",
+    palette: { primary: "#1c2f26", secondary: "#ef6aa0", trim: "#ffcadc", accent: "#94ffbd", dark: "#07110c", glow: "rgba(255, 202, 220, 0.5)" },
+    stats: { speed: 540, jump: 910, weight: 0.96, power: 0.98 },
+    special: "poison",
+    ultimate: "venomRain",
+    variant: "halo",
+    bio: "Elegant poison arcs with floaty aerial follow-ups."
+  },
+  {
+    id: "iron",
+    name: "Iron Howl",
+    title: "Metro Bruiser",
+    palette: { primary: "#33373c", secondary: "#7b838b", trim: "#ffdf6d", accent: "#ffffff", dark: "#101215", glow: "rgba(255, 223, 109, 0.48)" },
+    stats: { speed: 430, jump: 790, weight: 1.3, power: 1.28 },
+    special: "flare",
+    ultimate: "overdrive",
+    variant: "block",
+    bio: "Slow, loud, and terrifying when the hit lands."
+  },
+  {
+    id: "prism",
+    name: "Prism Lux",
+    title: "Glass Magician",
+    palette: { primary: "#20244b", secondary: "#9c6dff", trim: "#7dfff5", accent: "#ffd8ff", dark: "#090b1d", glow: "rgba(125, 255, 245, 0.55)" },
+    stats: { speed: 555, jump: 930, weight: 0.88, power: 0.9 },
+    special: "star",
+    ultimate: "mineShift",
+    variant: "halo",
+    bio: "Glass-bright projectiles and tricky mine setups."
+  },
+  {
+    id: "echo",
+    name: "Echo Drift",
+    title: "Sound Runner",
+    palette: { primary: "#12283a", secondary: "#2f87a7", trim: "#f8ff70", accent: "#b9f6ff", dark: "#061018", glow: "rgba(248, 255, 112, 0.5)" },
+    stats: { speed: 600, jump: 900, weight: 0.9, power: 0.9 },
+    special: "bolt",
+    ultimate: "stormSprint",
+    variant: "visor",
+    bio: "Rhythm dashes, sonic sparks, and fast exits."
+  },
+  {
+    id: "lunar",
+    name: "Lunar Koi",
+    title: "Moon Tide",
+    palette: { primary: "#112640", secondary: "#516db6", trim: "#eef4ff", accent: "#8dffcf", dark: "#070d17", glow: "rgba(238, 244, 255, 0.48)" },
+    stats: { speed: 500, jump: 950, weight: 0.98, power: 0.96 },
+    special: "wave",
+    ultimate: "forceField",
+    variant: "crest",
+    bio: "Moonlit movement with smooth water knockback."
+  },
+  {
+    id: "blade",
+    name: "Blade Finch",
+    title: "Sky Cutter",
+    palette: { primary: "#253238", secondary: "#e8e8e8", trim: "#ff5c8a", accent: "#ffffff", dark: "#0a1012", glow: "rgba(255, 92, 138, 0.52)" },
+    stats: { speed: 575, jump: 940, weight: 0.94, power: 1.0 },
+    special: "star",
+    ultimate: "stormSprint",
+    variant: "wing",
+    bio: "Air-focused slashes and high-speed chase routes."
+  },
+  {
+    id: "quake",
+    name: "Quake Unit",
+    title: "Fault Breaker",
+    palette: { primary: "#3b2e24", secondary: "#8b6d4d", trim: "#ff9f45", accent: "#ffe0a6", dark: "#150f0a", glow: "rgba(255, 159, 69, 0.5)" },
+    stats: { speed: 440, jump: 805, weight: 1.26, power: 1.24 },
+    special: "flare",
+    ultimate: "forceField",
+    variant: "block",
+    bio: "Grounded pressure with explosive anti-air control."
+  },
+  {
+    id: "nova",
+    name: "Nova Saint",
+    title: "Solar Ace",
+    palette: { primary: "#38284d", secondary: "#ff8f4d", trim: "#fff06d", accent: "#ffffff", dark: "#120a18", glow: "rgba(255, 240, 109, 0.56)" },
+    stats: { speed: 530, jump: 895, weight: 1.0, power: 1.08 },
+    special: "star",
+    ultimate: "overdrive",
+    variant: "halo",
+    bio: "Solar bursts, clean spacing, and radiant finishers."
+  },
+  {
+    id: "glitch",
+    name: "Glitch Hex",
+    title: "Broken Code",
+    palette: { primary: "#171b2a", secondary: "#00c2a8", trim: "#ff4fd8", accent: "#d9fff9", dark: "#05070d", glow: "rgba(255, 79, 216, 0.5)" },
+    stats: { speed: 585, jump: 920, weight: 0.9, power: 0.92 },
+    special: "bolt",
+    ultimate: "mineShift",
+    variant: "visor",
+    bio: "Jittery speed, digital traps, and odd angles."
+  },
+  {
+    id: "aurora",
+    name: "Aurora Nyx",
+    title: "Light Weaver",
+    palette: { primary: "#1c2344", secondary: "#6e8cff", trim: "#a7ffeb", accent: "#ffe2ff", dark: "#080b18", glow: "rgba(167, 255, 235, 0.52)" },
+    stats: { speed: 545, jump: 945, weight: 0.93, power: 0.94 },
+    special: "wave",
+    ultimate: "forceField",
+    variant: "halo",
+    bio: "Elegant shields and luminous mid-range control."
+  },
+  {
+    id: "reef",
+    name: "Reef Breaker",
+    title: "Coral Guard",
+    palette: { primary: "#173a38", secondary: "#ff7f6e", trim: "#72ffdc", accent: "#fff1d7", dark: "#061211", glow: "rgba(114, 255, 220, 0.5)" },
+    stats: { speed: 480, jump: 850, weight: 1.12, power: 1.06 },
+    special: "wave",
+    ultimate: "venomRain",
+    variant: "crest",
+    bio: "Splashy pressure with toxic coral zoning."
+  },
+  {
+    id: "onyx",
+    name: "Onyx Crown",
+    title: "Royal Heavy",
+    palette: { primary: "#201825", secondary: "#5d4768", trim: "#f4c95d", accent: "#fff5ce", dark: "#08050a", glow: "rgba(244, 201, 93, 0.48)" },
+    stats: { speed: 420, jump: 800, weight: 1.34, power: 1.3 },
+    special: "flare",
+    ultimate: "overdrive",
+    variant: "horn",
+    bio: "Regal, heavy, and built to delete stocks."
+  },
+  {
+    id: "pulse",
+    name: "Pulse Mako",
+    title: "Bio Racer",
+    palette: { primary: "#152e31", secondary: "#2ff0a4", trim: "#e7ff5a", accent: "#ffffff", dark: "#061111", glow: "rgba(231, 255, 90, 0.52)" },
+    stats: { speed: 620, jump: 885, weight: 0.86, power: 0.88 },
+    special: "bolt",
+    ultimate: "stormSprint",
+    variant: "fin",
+    bio: "Fastest ground speed, risky hits, bright exits."
+  },
+  {
+    id: "spectra",
+    name: "Spectra Vale",
+    title: "Ghost Lens",
+    palette: { primary: "#20223b", secondary: "#6c6f8f", trim: "#d8fff9", accent: "#c1a7ff", dark: "#070812", glow: "rgba(216, 255, 249, 0.48)" },
+    stats: { speed: 555, jump: 920, weight: 0.91, power: 0.91 },
+    special: "star",
+    ultimate: "mineShift",
+    variant: "visor",
+    bio: "Ghostly spacing, delayed traps, quick punishes."
+  },
+  {
+    id: "cipher",
+    name: "Cipher Rex",
+    title: "Data Knight",
+    palette: { primary: "#152238", secondary: "#4268a6", trim: "#62ff84", accent: "#dfffe7", dark: "#050b13", glow: "rgba(98, 255, 132, 0.5)" },
+    stats: { speed: 515, jump: 875, weight: 1.02, power: 1.03 },
+    special: "poison",
+    ultimate: "venomRain",
+    variant: "block",
+    bio: "Encrypted poison patterns and sturdy mid-stage play."
+  },
+  {
+    id: "magma",
+    name: "Magma Rook",
+    title: "Core Warden",
+    palette: { primary: "#341916", secondary: "#a13f2b", trim: "#ff6f3c", accent: "#ffd1a6", dark: "#110605", glow: "rgba(255, 111, 60, 0.5)" },
+    stats: { speed: 450, jump: 815, weight: 1.24, power: 1.25 },
+    special: "flare",
+    ultimate: "overdrive",
+    variant: "block",
+    bio: "Molten armor, punishing specials, huge knockback."
+  },
+  {
+    id: "zephyr",
+    name: "Zephyr Nine",
+    title: "Wind Pilot",
+    palette: { primary: "#182d36", secondary: "#73b9d8", trim: "#e5ff78", accent: "#ffffff", dark: "#071014", glow: "rgba(229, 255, 120, 0.5)" },
+    stats: { speed: 605, jump: 965, weight: 0.84, power: 0.86 },
+    special: "wave",
+    ultimate: "stormSprint",
+    variant: "wing",
+    bio: "Air speed, wind arcs, and feather-light movement."
   }
 ];
+
+const statProfiles = {
+  vpeak: { range: 1.1, defense: 1.02, control: 1.06, meter: 1.12 },
+  astra: { range: 1.08, defense: 0.92, control: 1.18, meter: 1.2 },
+  forge: { range: 0.94, defense: 1.2, control: 0.86, meter: 0.94 },
+  tide: { range: 1.18, defense: 1.08, control: 1, meter: 1.03 },
+  volt: { range: 0.96, defense: 0.88, control: 1.3, meter: 1.08 },
+  ember: { range: 1.04, defense: 1, control: 1.02, meter: 0.98 },
+  frost: { range: 1.2, defense: 1.18, control: 0.88, meter: 0.96 },
+  shade: { range: 1.12, defense: 0.86, control: 1.28, meter: 1.18 },
+  lotus: { range: 1.22, defense: 0.96, control: 1.14, meter: 1.14 },
+  iron: { range: 0.88, defense: 1.34, control: 0.78, meter: 0.9 },
+  prism: { range: 1.24, defense: 0.84, control: 1.2, meter: 1.24 },
+  echo: { range: 1, defense: 0.88, control: 1.32, meter: 1.12 },
+  lunar: { range: 1.18, defense: 1, control: 1.16, meter: 1.06 },
+  blade: { range: 1.16, defense: 0.92, control: 1.22, meter: 1.04 },
+  quake: { range: 0.92, defense: 1.28, control: 0.82, meter: 0.9 },
+  nova: { range: 1.1, defense: 1, control: 1.04, meter: 1.15 },
+  glitch: { range: 1.14, defense: 0.86, control: 1.26, meter: 1.22 },
+  aurora: { range: 1.2, defense: 0.94, control: 1.18, meter: 1.12 },
+  reef: { range: 1.16, defense: 1.12, control: 0.96, meter: 0.98 },
+  onyx: { range: 0.9, defense: 1.36, control: 0.76, meter: 0.86 },
+  pulse: { range: 0.98, defense: 0.84, control: 1.35, meter: 1.08 },
+  spectra: { range: 1.22, defense: 0.88, control: 1.24, meter: 1.2 },
+  cipher: { range: 1.08, defense: 1.06, control: 1.02, meter: 1.1 },
+  magma: { range: 0.94, defense: 1.26, control: 0.84, meter: 0.9 },
+  zephyr: { range: 1.06, defense: 0.82, control: 1.36, meter: 1.05 }
+};
+
+for (const fighter of fighters) {
+  fighter.stats = {
+    range: 1,
+    defense: 1,
+    control: 1,
+    meter: 1,
+    ...fighter.stats,
+    ...statProfiles[fighter.id]
+  };
+}
 
 const arenas = [
   {
@@ -574,6 +833,14 @@ function updateSelect() {
       arenaIndex = (arenaIndex + 1) % arenas.length;
       platforms = arenas[arenaIndex].platforms;
     }
+    if (button && button.action === "prev") {
+      selectedIndex = (selectedIndex - 1 + fighters.length) % fighters.length;
+      burst(420, 600, fighters[selectedIndex].palette.trim, 14, 2);
+    }
+    if (button && button.action === "next") {
+      selectedIndex = (selectedIndex + 1) % fighters.length;
+      burst(860, 600, fighters[selectedIndex].palette.trim, 14, 2);
+    }
   }
 }
 
@@ -654,7 +921,7 @@ function updateFighter(f, input, opponent, dt) {
   f.speedMode = Math.max(0, f.speedMode - dt);
   f.forceField = Math.max(0, f.forceField - dt);
   f.fieldHitCooldown = Math.max(0, f.fieldHitCooldown - dt);
-  f.ultimateMeter = clamp(f.ultimateMeter + dt * 5.5, 0, 100);
+  f.ultimateMeter = clamp(f.ultimateMeter + dt * 5.5 * statValue(char, "meter"), 0, 100);
   f.jumpBuffer = input.jump ? 0.14 : Math.max(0, f.jumpBuffer - dt);
   f.attackBuffer = input.light ? 0.12 : Math.max(0, f.attackBuffer - dt);
   f.specialBuffer = input.special ? 0.12 : Math.max(0, f.specialBuffer - dt);
@@ -677,7 +944,7 @@ function updateFighter(f, input, opponent, dt) {
 
   if (f.stun <= 0) {
     const maxSpeed = effectiveSpeed(f);
-    const accel = (f.onGround ? 3600 : 2100) * (maxSpeed / 520);
+    const accel = (f.onGround ? 3600 : 2100) * (maxSpeed / 520) * statValue(char, "control");
     if (input.left) {
       f.vx -= accel * dt;
       f.facing = -1;
@@ -706,7 +973,7 @@ function updateFighter(f, input, opponent, dt) {
     if (f.dashBuffer > 0 && f.dashCooldown <= 0) {
       f.vx = f.facing * (780 + maxSpeed * 0.32);
       f.invuln = Math.max(f.invuln, 0.12);
-      f.dashCooldown = 0.8;
+      f.dashCooldown = 0.82 / statValue(char, "control");
       f.dashBuffer = 0;
       trail(f.x, f.y, char.palette.trim, 16);
       if (f.mineMode > 0 && f.mineDropCooldown <= 0) {
@@ -732,7 +999,7 @@ function updateFighter(f, input, opponent, dt) {
 
   if (f.forceField > 0 && opponent && opponent.respawnTimer <= 0) {
     const distance = Math.hypot(opponent.x - f.x, opponent.y - f.y);
-    if (distance < 165 && f.fieldHitCooldown <= 0) {
+    if (distance < 165 * statValue(char, "range") && f.fieldHitCooldown <= 0) {
       const direction = Math.sign(opponent.x - f.x || f.facing);
       opponent.vx = direction * (720 + opponent.damage * 4);
       opponent.vy = -360 - opponent.damage * 1.2;
@@ -777,9 +1044,10 @@ function updateFighter(f, input, opponent, dt) {
 }
 
 function startLight(f) {
+  const control = statValue(f.character, "control");
   f.attackTimer = 0.18;
   f.attackFrame = 0.18;
-  f.attackCooldown = 0.32;
+  f.attackCooldown = 0.34 / control;
   f.attackHits = new Set();
   slash(f.x + f.facing * 52, f.y - 12, f.character.palette.trim, f.facing);
 }
@@ -801,8 +1069,17 @@ function effectivePower(f) {
   return f.character.stats.power;
 }
 
+function effectiveDefense(f) {
+  if (f.overdrive > 0) return 1.4;
+  return statValue(f.character, "defense");
+}
+
+function statValue(character, key) {
+  return character.stats[key] ?? 1;
+}
+
 function chargeUltimate(f, amount) {
-  f.ultimateMeter = clamp(f.ultimateMeter + amount, 0, 100);
+  f.ultimateMeter = clamp(f.ultimateMeter + amount * statValue(f.character, "meter"), 0, 100);
 }
 
 function dropMine(f) {
@@ -892,8 +1169,10 @@ function startUltimate(f, opponent) {
 
 function startSpecial(f, opponent) {
   const char = f.character;
+  const range = statValue(char, "range");
+  const control = statValue(char, "control");
   f.specialTimer = 0.28;
-  f.specialCooldown = 1.15;
+  f.specialCooldown = 1.18 / control;
 
   if (char.special === "poison") {
     projectiles.push({
@@ -901,10 +1180,10 @@ function startSpecial(f, opponent) {
       owner: f,
       x: f.x + f.facing * 44,
       y: f.y - 24,
-      vx: f.facing * 760,
+      vx: f.facing * 760 * range,
       vy: -80,
-      r: 15,
-      life: 1.08,
+      r: 14 + 2 * range,
+      life: 1.02 + 0.14 * range,
       damage: 7,
       color: char.palette.trim
     });
@@ -917,10 +1196,10 @@ function startSpecial(f, opponent) {
       owner: f,
       x: f.x + f.facing * 44,
       y: f.y - 34,
-      vx: f.facing * 870,
+      vx: f.facing * 870 * range,
       vy: Math.sin(globalTime * 5) * 80,
-      r: 14,
-      life: 0.92,
+      r: 13 + 2 * range,
+      life: 0.86 + 0.12 * range,
       damage: 8,
       color: char.palette.trim
     });
@@ -930,7 +1209,7 @@ function startSpecial(f, opponent) {
   if (char.special === "flare") {
     f.vy = Math.min(f.vy, -680);
     f.vx += f.facing * 220;
-    const hitbox = { x: f.x + f.facing * 38, y: f.y - 54, w: 106, h: 134 };
+    const hitbox = { x: f.x + f.facing * 38 * range, y: f.y - 54, w: 98 + 26 * range, h: 134 };
     specialHit(f, opponent, hitbox, 12, 520, 720, 0);
     burst(f.x + f.facing * 42, f.y - 38, char.palette.trim, 34, 5);
   }
@@ -941,10 +1220,10 @@ function startSpecial(f, opponent) {
       owner: f,
       x: f.x + f.facing * 46,
       y: f.y + 10,
-      vx: f.facing * 620,
+      vx: f.facing * 620 * range,
       vy: 0,
-      r: 24,
-      life: 1.18,
+      r: 21 + 4 * range,
+      life: 1.08 + 0.16 * range,
       damage: 6.5,
       color: char.palette.trim
     });
@@ -952,9 +1231,9 @@ function startSpecial(f, opponent) {
   }
 
   if (char.special === "bolt") {
-    f.vx = f.facing * 1040;
+    f.vx = f.facing * 1040 * control;
     f.invuln = Math.max(f.invuln, 0.1);
-    const hitbox = { x: f.x + f.facing * 64, y: f.y - 26, w: 126, h: 82 };
+    const hitbox = { x: f.x + f.facing * 64 * range, y: f.y - 26, w: 116 + 24 * range, h: 82 };
     specialHit(f, opponent, hitbox, 9, 650, 300, 0);
     trail(f.x, f.y - 8, char.palette.trim, 32);
   }
@@ -965,10 +1244,11 @@ function resolveMelee(attacker, defender) {
   const active = attacker.attackTimer < 0.16 && attacker.attackTimer > 0.04;
   if (!active || attacker.attackHits.has(defender)) return;
 
+  const range = statValue(attacker.character, "range");
   const hitbox = {
-    x: attacker.x + attacker.facing * 58,
+    x: attacker.x + attacker.facing * (46 + 16 * range),
     y: attacker.y - 16,
-    w: 104,
+    w: 92 + 34 * range,
     h: 84
   };
   if (rectCircleHit(hitbox, defender)) {
@@ -986,21 +1266,24 @@ function specialHit(attacker, defender, hitbox, damage, kbX, kbY, poisonTime) {
 
 function applyHit(attacker, defender, damage, kbX, kbY, poisonTime) {
   if (defender.invuln > 0) return;
+  const defense = effectiveDefense(defender);
+  const finalDamage = damage / defense;
   const scale = 1 + defender.damage / 95;
-  defender.damage += damage;
-  defender.vx = attacker.facing * kbX * scale / defender.character.stats.weight;
-  defender.vy = -kbY * scale / defender.character.stats.weight;
-  defender.stun = clamp(0.13 + defender.damage / 280, 0.13, 0.62);
+  const resistance = defender.character.stats.weight * clamp(defense, 0.82, 1.4);
+  defender.damage += finalDamage;
+  defender.vx = attacker.facing * kbX * scale / resistance;
+  defender.vy = -kbY * scale / resistance;
+  defender.stun = clamp((0.13 + defender.damage / 280) / defense, 0.11, 0.62);
   defender.flash = 0.12;
   defender.combo += 1;
   if (poisonTime > 0) {
     defender.poison = Math.max(defender.poison, poisonTime);
   }
-  if (attacker.ultimateMeter !== undefined) chargeUltimate(attacker, 9 + damage * 0.7);
+  if (attacker.ultimateMeter !== undefined) chargeUltimate(attacker, 9 + finalDamage * 0.7);
   if (defender.ultimateMeter !== undefined) chargeUltimate(defender, 5);
   freeze = 0.022;
-  shake = Math.max(shake, 5 + damage * 0.25);
-  burst(defender.x, defender.y - 20, attacker.character.palette.trim, Math.round(12 + damage), 3.2);
+  shake = Math.max(shake, 5 + finalDamage * 0.25);
+  burst(defender.x, defender.y - 20, attacker.character.palette.trim, Math.round(12 + finalDamage), 3.2);
 }
 
 function updateProjectiles(dt) {
@@ -1759,11 +2042,7 @@ function drawFighter(f) {
 
   ctx.rotate(clamp(f.vx / 6200, -0.08, 0.08));
   ctx.scale(f.facing, 1);
-  if (f.character.id === "vpeak") drawVPeak(f);
-  if (f.character.id === "astra") drawAstra(f);
-  if (f.character.id === "forge") drawForge(f);
-  if (f.character.id === "tide") drawTide(f);
-  if (f.character.id === "volt") drawVolt(f);
+  drawCharacterSprite(f);
 
   if (f.attackTimer > 0) {
     ctx.globalAlpha = clamp(f.attackTimer * 5, 0, 0.55);
@@ -1837,6 +2116,15 @@ function drawGlowPath(points, color, width = 4) {
   });
   ctx.stroke();
   ctx.restore();
+}
+
+function drawCharacterSprite(f) {
+  if (f.character.id === "vpeak") return drawVPeak(f);
+  if (f.character.id === "astra") return drawAstra(f);
+  if (f.character.id === "forge") return drawForge(f);
+  if (f.character.id === "tide") return drawTide(f);
+  if (f.character.id === "volt") return drawVolt(f);
+  return drawVariantFighter(f);
 }
 
 function drawBodyBase(palette, options = {}) {
@@ -1939,85 +2227,170 @@ function drawVPeak(f) {
   drawBodyBase(p, { shoulder: 1.12 });
 
   ctx.save();
-  ctx.shadowBlur = 18;
+  ctx.shadowBlur = 24;
   ctx.shadowColor = p.glow;
-  const hood = ctx.createLinearGradient(-42, -120, 42, -46);
-  hood.addColorStop(0, "#1e2a2a");
-  hood.addColorStop(0.42, "#0d1515");
-  hood.addColorStop(1, "#050909");
+  const hood = ctx.createLinearGradient(-50, -126, 48, -42);
+  hood.addColorStop(0, "#2f3d3d");
+  hood.addColorStop(0.28, "#142222");
+  hood.addColorStop(0.68, "#091111");
+  hood.addColorStop(1, "#030707");
   ctx.fillStyle = hood;
   ctx.beginPath();
-  ctx.moveTo(-45, -61);
-  ctx.quadraticCurveTo(-34, -112, 4, -120);
-  ctx.quadraticCurveTo(44, -113, 45, -58);
-  ctx.quadraticCurveTo(27, -80, 2, -84);
-  ctx.quadraticCurveTo(-25, -81, -45, -61);
+  ctx.moveTo(-52, -55);
+  ctx.bezierCurveTo(-50, -98, -29, -126, 2, -129);
+  ctx.bezierCurveTo(36, -126, 54, -96, 50, -55);
+  ctx.bezierCurveTo(31, -76, 12, -87, -1, -87);
+  ctx.bezierCurveTo(-18, -86, -36, -76, -52, -55);
   ctx.fill();
-  ctx.strokeStyle = p.trim;
-  ctx.lineWidth = 3.5;
+  ctx.strokeStyle = rgba(p.trim, 0.92);
+  ctx.lineWidth = 4;
   ctx.stroke();
+
+  ctx.globalAlpha = 0.34;
+  ctx.strokeStyle = "#ffffff";
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(-35, -73);
+  ctx.bezierCurveTo(-26, -109, -4, -120, 24, -111);
+  ctx.stroke();
+  ctx.globalAlpha = 1;
   ctx.restore();
 
-  const helmet = ctx.createLinearGradient(-26, -102, 28, -42);
-  helmet.addColorStop(0, "#78898b");
-  helmet.addColorStop(0.16, "#405255");
-  helmet.addColorStop(0.62, "#1c292b");
-  helmet.addColorStop(1, "#071011");
-  ctx.fillStyle = helmet;
+  ctx.save();
+  ctx.shadowBlur = 12;
+  ctx.shadowColor = p.glow;
+  const shell = ctx.createLinearGradient(-31, -111, 44, -44);
+  shell.addColorStop(0, "#b7c7c6");
+  shell.addColorStop(0.12, "#627777");
+  shell.addColorStop(0.48, "#26383a");
+  shell.addColorStop(1, "#071011");
+  ctx.fillStyle = shell;
   ctx.beginPath();
-  ctx.moveTo(-30, -71);
-  ctx.quadraticCurveTo(-20, -104, 13, -101);
-  ctx.quadraticCurveTo(36, -92, 33, -62);
-  ctx.quadraticCurveTo(18, -43, -10, -45);
-  ctx.quadraticCurveTo(-31, -52, -30, -71);
+  ctx.moveTo(-35, -70);
+  ctx.bezierCurveTo(-35, -96, -15, -112, 8, -109);
+  ctx.bezierCurveTo(33, -106, 47, -86, 40, -62);
+  ctx.bezierCurveTo(32, -44, 12, -38, -9, -42);
+  ctx.bezierCurveTo(-29, -46, -38, -56, -35, -70);
   ctx.fill();
   ctx.strokeStyle = "#010606";
-  ctx.lineWidth = 3;
+  ctx.lineWidth = 3.5;
+  ctx.stroke();
+
+  const snout = ctx.createLinearGradient(-4, -78, 49, -55);
+  snout.addColorStop(0, "#42585a");
+  snout.addColorStop(0.55, "#182629");
+  snout.addColorStop(1, "#071011");
+  ctx.fillStyle = snout;
+  ctx.beginPath();
+  ctx.moveTo(-9, -73);
+  ctx.lineTo(24, -79);
+  ctx.quadraticCurveTo(46, -76, 50, -63);
+  ctx.quadraticCurveTo(39, -55, 18, -53);
+  ctx.quadraticCurveTo(3, -55, -9, -64);
+  ctx.closePath();
+  ctx.fill();
+  ctx.strokeStyle = "rgba(0, 0, 0, 0.68)";
+  ctx.lineWidth = 2.5;
   ctx.stroke();
 
   const plates = [
-    [[-18, -89], [-3, -102], [5, -80], [-4, -69]],
-    [[7, -96], [24, -88], [18, -70], [4, -80]],
-    [[-23, -67], [-3, -69], [-9, -52], [-25, -56]],
-    [[0, -65], [25, -73], [25, -59], [9, -51]]
+    [[-20, -91], [-4, -106], [4, -83], [-6, -72]],
+    [[5, -100], [25, -91], [18, -73], [3, -82]],
+    [[-28, -68], [-5, -72], [-12, -52], [-30, -57]],
+    [[2, -69], [30, -74], [31, -59], [10, -51]],
+    [[-7, -83], [6, -82], [4, -68], [-5, -67]]
   ];
   for (const plate of plates) {
-    drawArmorPanel(plate, "rgba(165, 189, 190, 0.18)", "rgba(0, 0, 0, 0.58)", 1.4);
+    drawArmorPanel(plate, "rgba(180, 210, 207, 0.2)", "rgba(0, 0, 0, 0.58)", 1.4);
   }
 
-  ctx.fillStyle = p.trim;
-  ctx.shadowBlur = 14;
-  ctx.shadowColor = p.trim;
-  ctx.beginPath();
-  ctx.ellipse(-13, -76, 10, 5, -0.22, 0, Math.PI * 2);
-  ctx.ellipse(18, -78, 9, 5, 0.18, 0, Math.PI * 2);
-  ctx.fill();
+  for (let i = 0; i < 4; i += 1) {
+    const y = -100 + i * 9;
+    drawArmorPanel(
+      [[-4, y], [7, y + 3], [3, y + 10], [-7, y + 6]],
+      i % 2 ? "rgba(88, 255, 123, 0.24)" : "rgba(210, 232, 230, 0.16)",
+      "rgba(0, 0, 0, 0.42)",
+      1
+    );
+  }
 
-  ctx.shadowBlur = 0;
+  ctx.save();
+  ctx.shadowBlur = 18;
+  ctx.shadowColor = p.trim;
+  const eyeGrad = ctx.createRadialGradient(0, -76, 2, 0, -76, 24);
+  eyeGrad.addColorStop(0, "#ffffff");
+  eyeGrad.addColorStop(0.28, p.accent);
+  eyeGrad.addColorStop(1, p.trim);
+  ctx.fillStyle = eyeGrad;
+  ctx.beginPath();
+  ctx.moveTo(-26, -79);
+  ctx.quadraticCurveTo(-14, -88, -2, -79);
+  ctx.quadraticCurveTo(-13, -70, -26, -79);
+  ctx.moveTo(7, -80);
+  ctx.quadraticCurveTo(22, -90, 37, -78);
+  ctx.quadraticCurveTo(23, -70, 7, -80);
+  ctx.fill();
+  ctx.restore();
+
+  ctx.save();
+  ctx.shadowBlur = 9;
+  ctx.shadowColor = "#111";
   ctx.fillStyle = "rgba(0, 0, 0, 0.55)";
   ctx.beginPath();
-  ctx.moveTo(-2, -69);
-  ctx.lineTo(12, -64);
-  ctx.lineTo(3, -57);
-  ctx.lineTo(-9, -61);
+  ctx.moveTo(17, -66);
+  ctx.lineTo(35, -65);
+  ctx.lineTo(24, -58);
+  ctx.lineTo(5, -60);
   ctx.closePath();
   ctx.fill();
 
+  ctx.fillStyle = p.trim;
+  ctx.globalAlpha = 0.55;
+  ctx.beginPath();
+  ctx.arc(31, -66, 2.4, 0, Math.PI * 2);
+  ctx.arc(38, -63, 1.8, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.globalAlpha = 1;
+  ctx.restore();
+
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.2)";
+  ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  ctx.moveTo(-27, -63);
+  ctx.quadraticCurveTo(-8, -55, 16, -54);
+  ctx.stroke();
+
+  ctx.save();
   ctx.strokeStyle = p.trim;
-  ctx.lineWidth = 4;
+  ctx.lineWidth = 4.5;
+  ctx.shadowBlur = 15;
+  ctx.shadowColor = p.trim;
   ctx.beginPath();
   ctx.moveTo(5, -47);
   ctx.lineTo(15, -22);
   ctx.stroke();
-  ctx.lineWidth = 2;
   ctx.globalAlpha = 0.6;
+  ctx.lineWidth = 2.2;
   ctx.beginPath();
   ctx.moveTo(-17, -47);
   ctx.lineTo(-26, -27);
   ctx.moveTo(25, -49);
   ctx.lineTo(31, -32);
   ctx.stroke();
-  ctx.globalAlpha = 1;
+  ctx.restore();
+
+  ctx.save();
+  ctx.fillStyle = "rgba(88, 255, 123, 0.18)";
+  ctx.strokeStyle = rgba(p.trim, 0.75);
+  ctx.lineWidth = 2;
+  roundRect(-47, -29, 14, 42, 7);
+  ctx.fill();
+  ctx.stroke();
+  roundRect(37, -30, 12, 38, 6);
+  ctx.fill();
+  ctx.stroke();
+  ctx.restore();
+  ctx.restore();
 }
 
 function drawAstra(f) {
@@ -2197,6 +2570,332 @@ function drawVolt(f) {
   drawGlowPath([[-17, -49], [-5, -37], [6, -50], [19, -38]], p.secondary, 2.5);
 }
 
+function drawVariantFighter(f) {
+  const p = f.character.palette;
+  const weight = f.character.stats.weight;
+  const shoulder = clamp(0.88 + weight * 0.18, 0.95, 1.24);
+  const bulk = clamp(0.92 + weight * 0.16, 0.94, 1.18);
+  const variant = f.character.variant || "visor";
+  drawBodyBase(p, { shoulder, bulk });
+
+  const helm = ctx.createLinearGradient(-34, -108, 34, -46);
+  helm.addColorStop(0, p.accent);
+  helm.addColorStop(0.18, p.secondary);
+  helm.addColorStop(0.68, p.primary);
+  helm.addColorStop(1, p.dark);
+  ctx.fillStyle = p.dark;
+  roundRect(-34, -101, 68, 56, variant === "block" ? 10 : 19);
+  ctx.fill();
+  ctx.fillStyle = helm;
+  roundRect(-27, -94, 54, 44, variant === "block" ? 8 : 16);
+  ctx.fill();
+  ctx.strokeStyle = "rgba(0, 0, 0, 0.65)";
+  ctx.lineWidth = 3;
+  ctx.stroke();
+
+  ctx.save();
+  ctx.shadowBlur = 16;
+  ctx.shadowColor = p.trim;
+  ctx.fillStyle = p.trim;
+  if (variant === "horn") {
+    ctx.beginPath();
+    ctx.moveTo(-25, -108);
+    ctx.lineTo(-6, -88);
+    ctx.lineTo(-15, -87);
+    ctx.closePath();
+    ctx.moveTo(25, -108);
+    ctx.lineTo(6, -88);
+    ctx.lineTo(15, -87);
+    ctx.closePath();
+    ctx.fill();
+  } else if (variant === "crest") {
+    ctx.beginPath();
+    ctx.moveTo(0, -124);
+    ctx.quadraticCurveTo(24, -104, 18, -83);
+    ctx.quadraticCurveTo(0, -99, -18, -83);
+    ctx.quadraticCurveTo(-24, -104, 0, -124);
+    ctx.fill();
+  } else if (variant === "halo") {
+    ctx.strokeStyle = p.trim;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.arc(0, -107, 24, Math.PI * 0.05, Math.PI * 1.9);
+    ctx.stroke();
+    starPath(0, -125, 11, 4, 5);
+    ctx.fill();
+  } else if (variant === "wing") {
+    drawArmorPanel([[-32, -86], [-64, -74], [-34, -63]], rgba(p.trim, 0.55), "rgba(0,0,0,0.35)", 2);
+    drawArmorPanel([[32, -86], [64, -74], [34, -63]], rgba(p.trim, 0.55), "rgba(0,0,0,0.35)", 2);
+  } else if (variant === "fin") {
+    drawArmorPanel([[0, -124], [15, -92], [0, -82], [-15, -92]], p.trim, "rgba(0,0,0,0.45)", 2);
+  } else {
+    ctx.strokeStyle = p.trim;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(-24, -69);
+    ctx.lineTo(24, -69);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  const visorGrad = ctx.createLinearGradient(-22, -78, 22, -72);
+  visorGrad.addColorStop(0, "#ffffff");
+  visorGrad.addColorStop(0.35, p.accent);
+  visorGrad.addColorStop(1, p.trim);
+  ctx.save();
+  ctx.shadowBlur = 12;
+  ctx.shadowColor = p.trim;
+  ctx.fillStyle = visorGrad;
+  if (variant === "block") {
+    roundRect(-18, -78, 36, 10, 4);
+    ctx.fill();
+  } else {
+    ctx.beginPath();
+    ctx.ellipse(-11, -75, 7, 4, -0.1, 0, Math.PI * 2);
+    ctx.ellipse(12, -75, 7, 4, 0.1, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.restore();
+
+  ctx.strokeStyle = p.trim;
+  ctx.lineWidth = 3;
+  if (variant === "visor" || variant === "block") {
+    drawGlowPath([[-21, -58], [0, -51], [21, -58]], p.trim, 2.5);
+  } else {
+    drawGlowPath([[-14, -47], [-2, -34], [12, -48]], p.trim, 2.5);
+  }
+
+  drawSignatureDetails(f.character);
+}
+
+function drawSignatureDetails(character) {
+  const p = character.palette;
+  const id = character.id;
+
+  ctx.save();
+  ctx.shadowBlur = 14;
+  ctx.shadowColor = p.trim;
+  ctx.strokeStyle = p.trim;
+  ctx.fillStyle = p.trim;
+  ctx.lineWidth = 3;
+
+  if (id === "ember") {
+    ctx.strokeStyle = p.trim;
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(48, 42);
+    ctx.lineTo(78, -52);
+    ctx.stroke();
+    ctx.strokeStyle = p.accent;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(40, -70);
+    ctx.lineTo(21, -58);
+    ctx.moveTo(-20, -60);
+    ctx.lineTo(-35, -72);
+    ctx.stroke();
+  } else if (id === "frost") {
+    for (let i = 0; i < 5; i += 1) {
+      const x = -32 + i * 16;
+      drawArmorPanel([[x, -107], [x + 8, -130], [x + 16, -107]], rgba(p.trim, 0.45), "rgba(255,255,255,0.25)", 1.5);
+    }
+    drawArmorPanel([[-61, 4], [-42, -25], [-25, 4], [-42, 35]], rgba(p.accent, 0.38), p.trim, 2);
+  } else if (id === "shade") {
+    ctx.fillStyle = "rgba(5, 5, 11, 0.62)";
+    ctx.beginPath();
+    ctx.moveTo(-46, -92);
+    ctx.quadraticCurveTo(-82, -42, -50, 48);
+    ctx.quadraticCurveTo(-30, 19, -31, -70);
+    ctx.closePath();
+    ctx.fill();
+    drawGlowPath([[-34, -83], [-52, -44], [-42, 18]], p.trim, 2);
+  } else if (id === "lotus") {
+    for (let i = 0; i < 6; i += 1) {
+      const angle = -Math.PI / 2 + i * Math.PI / 5;
+      ctx.save();
+      ctx.translate(Math.cos(angle) * 24, -108 + Math.sin(angle) * 10);
+      ctx.rotate(angle);
+      ctx.fillStyle = rgba(p.secondary, 0.72);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 7, 18, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+  } else if (id === "iron") {
+    drawArmorPanel([[-69, 18], [-48, 2], [-33, 34], [-56, 53]], p.secondary, "rgba(0,0,0,0.55)", 2.5);
+    drawArmorPanel([[69, 18], [48, 2], [33, 34], [56, 53]], p.secondary, "rgba(0,0,0,0.55)", 2.5);
+    ctx.fillStyle = p.trim;
+    ctx.fillRect(-9, -111, 18, 8);
+  } else if (id === "prism") {
+    const shards = [[-48, -28], [48, -26], [-34, 38], [36, 36], [0, -126]];
+    for (const [x, y] of shards) {
+      drawArmorPanel([[x, y - 18], [x + 10, y], [x, y + 18], [x - 10, y]], rgba(p.accent, 0.5), p.trim, 1.5);
+    }
+  } else if (id === "echo") {
+    ctx.globalAlpha = 0.55;
+    for (let i = 0; i < 3; i += 1) {
+      ctx.beginPath();
+      ctx.arc(-44, -66, 20 + i * 13, -0.6, 0.72);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(44, -66, 20 + i * 13, Math.PI - 0.72, Math.PI + 0.6);
+      ctx.stroke();
+    }
+  } else if (id === "lunar") {
+    ctx.fillStyle = p.trim;
+    ctx.beginPath();
+    ctx.arc(0, -126, 19, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = p.dark;
+    ctx.beginPath();
+    ctx.arc(8, -130, 19, 0, Math.PI * 2);
+    ctx.fill();
+    drawGlowPath([[-37, 21], [-17, 9], [2, 20], [23, 9], [42, 21]], p.accent, 2);
+  } else if (id === "blade") {
+    drawArmorPanel([[-37, -98], [-79, -76], [-41, -63]], rgba(p.trim, 0.62), "rgba(0,0,0,0.38)", 2);
+    drawArmorPanel([[37, -98], [79, -76], [41, -63]], rgba(p.trim, 0.62), "rgba(0,0,0,0.38)", 2);
+    ctx.strokeStyle = p.secondary;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(-75, -75);
+    ctx.lineTo(-41, -72);
+    ctx.moveTo(75, -75);
+    ctx.lineTo(41, -72);
+    ctx.stroke();
+  } else if (id === "quake") {
+    drawArmorPanel([[47, 18], [79, 4], [94, 32], [59, 52]], p.secondary, "rgba(0,0,0,0.6)", 3);
+    ctx.strokeStyle = p.trim;
+    ctx.beginPath();
+    ctx.moveTo(42, -11);
+    ctx.lineTo(78, 12);
+    ctx.stroke();
+  } else if (id === "nova") {
+    for (let i = 0; i < 10; i += 1) {
+      const angle = i * Math.PI * 0.2;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(angle) * 23, -106 + Math.sin(angle) * 23);
+      ctx.lineTo(Math.cos(angle) * 37, -106 + Math.sin(angle) * 37);
+      ctx.stroke();
+    }
+    ctx.beginPath();
+    ctx.arc(0, -106, 18, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (id === "glitch") {
+    ctx.shadowBlur = 0;
+    const blocks = [[-48, -92, 12], [37, -109, 9], [46, -50, 14], [-56, -35, 10], [19, 32, 8], [-25, 45, 7]];
+    for (const [x, y, size] of blocks) {
+      ctx.fillStyle = Math.random() > 0.5 ? p.trim : p.secondary;
+      ctx.fillRect(x, y, size, size);
+    }
+  } else if (id === "aurora") {
+    ctx.globalAlpha = 0.65;
+    ctx.strokeStyle = p.accent;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(-58, -22);
+    ctx.bezierCurveTo(-18, -94, 20, -12, 59, -78);
+    ctx.stroke();
+    ctx.strokeStyle = p.trim;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(-60, 8);
+    ctx.bezierCurveTo(-20, -48, 18, 24, 60, -36);
+    ctx.stroke();
+  } else if (id === "reef") {
+    ctx.strokeStyle = p.secondary;
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(-38, -87);
+    ctx.lineTo(-58, -116);
+    ctx.moveTo(-51, -105);
+    ctx.lineTo(-66, -96);
+    ctx.moveTo(38, -87);
+    ctx.lineTo(58, -116);
+    ctx.moveTo(51, -105);
+    ctx.lineTo(66, -96);
+    ctx.stroke();
+  } else if (id === "onyx") {
+    drawArmorPanel([[-32, -98], [-20, -124], [-8, -99], [0, -129], [10, -99], [22, -124], [34, -98]], p.trim, "rgba(0,0,0,0.55)", 2);
+    ctx.fillStyle = p.dark;
+    roundRect(-21, -100, 42, 10, 4);
+    ctx.fill();
+  } else if (id === "pulse") {
+    drawArmorPanel([[0, -128], [19, -91], [0, -77], [-19, -91]], rgba(p.trim, 0.72), "rgba(0,0,0,0.42)", 2);
+    ctx.strokeStyle = p.secondary;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(-54, 34);
+    ctx.lineTo(-76, 52);
+    ctx.moveTo(54, 34);
+    ctx.lineTo(76, 52);
+    ctx.stroke();
+  } else if (id === "spectra") {
+    ctx.globalAlpha = 0.44;
+    ctx.fillStyle = p.accent;
+    ctx.beginPath();
+    ctx.moveTo(-42, -96);
+    ctx.bezierCurveTo(-67, -32, -36, 26, -55, 66);
+    ctx.bezierCurveTo(-12, 47, -13, -54, -8, -90);
+    ctx.closePath();
+    ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(42, -96);
+    ctx.bezierCurveTo(67, -32, 36, 26, 55, 66);
+    ctx.bezierCurveTo(12, 47, 13, -54, 8, -90);
+    ctx.closePath();
+    ctx.fill();
+  } else if (id === "cipher") {
+    ctx.strokeStyle = p.trim;
+    ctx.lineWidth = 2;
+    for (let i = -2; i <= 2; i += 1) {
+      ctx.beginPath();
+      ctx.moveTo(i * 11, -114);
+      ctx.lineTo(i * 11, -88);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(i * 11, -84, 3, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    drawGlowPath([[-38, 31], [-14, 18], [13, 33], [38, 17]], p.trim, 2);
+  } else if (id === "magma") {
+    ctx.strokeStyle = p.trim;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(-25, -88);
+    ctx.lineTo(-12, -76);
+    ctx.lineTo(-24, -62);
+    ctx.moveTo(25, -88);
+    ctx.lineTo(12, -76);
+    ctx.lineTo(24, -62);
+    ctx.stroke();
+    ctx.fillStyle = p.secondary;
+    ctx.beginPath();
+    ctx.ellipse(0, 43, 25, 9, 0, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (id === "zephyr") {
+    for (let i = 0; i < 4; i += 1) {
+      ctx.save();
+      ctx.translate(-50 - i * 5, -42 + i * 20);
+      ctx.rotate(-0.6);
+      ctx.fillStyle = rgba(p.accent, 0.48);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 8, 26, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      ctx.save();
+      ctx.translate(50 + i * 5, -42 + i * 20);
+      ctx.rotate(0.6);
+      ctx.fillStyle = rgba(p.accent, 0.48);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 8, 26, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+
+  ctx.restore();
+}
+
 function drawHud() {
   drawPlayerPanel(28, 24, player, gameMode === "local" ? "P1" : "YOU");
   drawPlayerPanel(WIDTH - 418, 24, rival, gameMode === "local" ? "P2" : "RIVAL");
@@ -2240,11 +2939,7 @@ function drawPlayerPanel(x, y, f, tag) {
   ctx.save();
   ctx.translate(x + 41, y + 67);
   ctx.scale(0.34, 0.34);
-  if (f.character.id === "vpeak") drawVPeak(f);
-  if (f.character.id === "astra") drawAstra(f);
-  if (f.character.id === "forge") drawForge(f);
-  if (f.character.id === "tide") drawTide(f);
-  if (f.character.id === "volt") drawVolt(f);
+  drawCharacterSprite(f);
   ctx.restore();
 
   ctx.fillStyle = "#a8b9c9";
@@ -2361,18 +3056,14 @@ function drawSelect() {
   ctx.translate(WIDTH / 2, 382);
   ctx.scale(1.86, 1.86);
   const fake = { character: selected, poison: selected.id === "vpeak" ? 1 : 0, attackTimer: 0, invuln: 0, respawnTimer: 0, h: 112 };
-  if (selected.id === "vpeak") drawVPeak(fake);
-  if (selected.id === "astra") drawAstra(fake);
-  if (selected.id === "forge") drawForge(fake);
-  if (selected.id === "tide") drawTide(fake);
-  if (selected.id === "volt") drawVolt(fake);
+  drawCharacterSprite(fake);
   ctx.restore();
 
   const panelX = 104;
-  const panelY = 176;
+  const panelY = 160;
   ctx.save();
   ctx.fillStyle = "rgba(6, 11, 18, 0.76)";
-  roundRect(panelX, panelY, 326, 310, 8);
+  roundRect(panelX, panelY, 326, 356, 8);
   ctx.fill();
   ctx.strokeStyle = selected.palette.trim;
   ctx.lineWidth = 2.5;
@@ -2387,8 +3078,12 @@ function drawSelect() {
   ctx.font = "600 17px system-ui, sans-serif";
   wrapText(selected.bio, panelX + 28, panelY + 133, 270, 27);
   drawStat(panelX + 30, panelY + 212, "SPD", selected.stats.speed / 620, selected.palette.trim);
-  drawStat(panelX + 30, panelY + 244, "AIR", selected.stats.jump / 960, selected.palette.trim);
-  drawStat(panelX + 30, panelY + 276, "POW", selected.stats.power / 1.25, selected.palette.trim);
+  drawStat(panelX + 30, panelY + 236, "AIR", selected.stats.jump / 965, selected.palette.trim);
+  drawStat(panelX + 30, panelY + 260, "POW", selected.stats.power / 1.3, selected.palette.trim);
+  drawStat(panelX + 30, panelY + 284, "RNG", selected.stats.range / 1.24, selected.palette.trim);
+  drawStat(panelX + 30, panelY + 308, "DEF", selected.stats.defense / 1.36, selected.palette.trim);
+  drawStat(panelX + 30, panelY + 332, "CTL", selected.stats.control / 1.36, selected.palette.trim);
+  drawStat(panelX + 30, panelY + 356, "ULT", selected.stats.meter / 1.24, selected.palette.trim);
   ctx.restore();
 
   const optionButtons = [
@@ -2429,12 +3124,42 @@ function drawSelect() {
   ctx.fillText(startButton.label, startButton.x + startButton.w / 2, startButton.y + 40);
   ctx.restore();
 
+  ctx.save();
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#b8cbda";
+  ctx.font = "800 14px system-ui, sans-serif";
+  ctx.fillText(`${selectedIndex + 1} / ${fighters.length} FIGHTERS`, WIDTH / 2, 526);
+  ctx.restore();
+
+  const navButtons = [
+    { x: 80, y: 570, w: 58, h: 58, label: "<", action: "prev" },
+    { x: WIDTH - 138, y: 570, w: 58, h: 58, label: ">", action: "next" }
+  ];
+  for (const nav of navButtons) {
+    buttons.push(nav);
+    const hoverNav = pointInRect(mouse.x, mouse.y, nav);
+    ctx.save();
+    ctx.fillStyle = hoverNav ? rgba(selected.palette.trim, 0.24) : "rgba(7, 12, 19, 0.78)";
+    roundRect(nav.x, nav.y, nav.w, nav.h, 8);
+    ctx.fill();
+    ctx.strokeStyle = hoverNav ? selected.palette.trim : "rgba(146, 241, 255, 0.42)";
+    ctx.lineWidth = 2.5;
+    ctx.stroke();
+    ctx.fillStyle = "#ffffff";
+    ctx.textAlign = "center";
+    ctx.font = "900 30px system-ui, sans-serif";
+    ctx.fillText(nav.label, nav.x + nav.w / 2, nav.y + 38);
+    ctx.restore();
+  }
+
   const cardW = 180;
   const gap = 18;
-  const startX = WIDTH / 2 - (fighters.length * cardW + (fighters.length - 1) * gap) / 2;
+  const visibleCount = 5;
+  const startX = WIDTH / 2 - (visibleCount * cardW + (visibleCount - 1) * gap) / 2;
   const y = 542;
-  for (let i = 0; i < fighters.length; i += 1) {
-    const x = startX + i * (cardW + gap);
+  for (let slot = 0; slot < visibleCount; slot += 1) {
+    const i = (selectedIndex - 2 + slot + fighters.length) % fighters.length;
+    const x = startX + slot * (cardW + gap);
     const card = { x, y, w: cardW, h: 110, index: i };
     cards.push(card);
     drawCharacterCard(card, fighters[i], i === selectedIndex);
@@ -2455,11 +3180,7 @@ function drawCharacterCard(card, character, selected) {
   ctx.translate(card.x + 45, card.y + 84);
   ctx.scale(0.42, 0.42);
   const fake = { character, poison: 0, attackTimer: 0, invuln: 0, respawnTimer: 0, h: 112 };
-  if (character.id === "vpeak") drawVPeak(fake);
-  if (character.id === "astra") drawAstra(fake);
-  if (character.id === "forge") drawForge(fake);
-  if (character.id === "tide") drawTide(fake);
-  if (character.id === "volt") drawVolt(fake);
+  drawCharacterSprite(fake);
   ctx.restore();
 
   ctx.fillStyle = "#ffffff";

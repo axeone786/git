@@ -1,6 +1,6 @@
 # Venom Arena
 
-An original platform fighter inspired by fast arena brawlers. The lead fighter, V-Peak, uses poison blades, venom flasks, and toxic clouds.
+An original platform fighter inspired by fast arena brawlers. The lead fighter, Nox, uses poison blades, venom flasks, toxic clouds, and venom-rain ultimates.
 
 This project has two playable versions:
 
@@ -10,6 +10,8 @@ This project has two playable versions:
 ## Browser Version
 
 Open `index.html` in Chrome, Safari, Edge, or VS Code Live Server.
+
+The browser version now has 25 fighters total: the original 5 plus 20 new characters. Fighters have varied speed, air, power, range, defense, control, and ultimate-charge stats.
 
 ## Python Version
 

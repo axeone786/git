@@ -3,10 +3,11 @@
 The full playable game is in `game.js`.
 
 - Character data starts near the top in `fighters`.
-- Keyboard controls are in `controlKeys` and `playerInput`.
+- Extra fighter stats are applied in `statProfiles`.
+- Keyboard controls are in `soloKeys`, `p1Keys`, and `p2Keys`.
 - Movement, jump buffering, dash, attacks, poison, and bot behavior are in the update functions.
 - Canvas drawing starts at `draw`, then branches into the arena, effects, HUD, and character renderers.
-- Character art is drawn by `drawVPeak`, `drawAstra`, `drawForge`, `drawTide`, and `drawVolt`.
+- Character art is drawn by the named renderers plus `drawVariantFighter` and `drawSignatureDetails` for the expanded roster.
 - The Python version is in `python_game/venom_arena.py`.
 
 Everything is local. There are no generated preview screens required.
