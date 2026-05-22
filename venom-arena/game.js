@@ -431,84 +431,84 @@ const moveProfiles = {
     ultimateMove: { name: "Redline Storm", text: "Speed doubles while lightning bolts fire ahead.", type: "storm", duration: 8.5, bolts: 8 }
   },
   ember: {
-    signature: { name: "Ash-Cut Rising", text: "Ember Ronin slices upward through a flame arc.", type: "flare", damage: 11.5, knockX: 520, knockY: 690, lift: 650 },
-    ultimateMove: { name: "Ronin Ignition", text: "A focused fire stance boosts power and launch.", type: "overdrive", duration: 9, burst: 105 }
+    signature: { name: "Blazing Draw", text: "A lightning-fast sword draw leaves burning fire hanging in the air.", type: "fireTrail" },
+    ultimateMove: { name: "Ash & Cinder", text: "Dashes through enemies, then every marked target erupts in delayed fire.", type: "delayedBurst" }
   },
   frost: {
-    signature: { name: "Glacier Shard", text: "Frost Vale fires a heavy ice shard that hits hard.", type: "star", damage: 9.6, speed: 760, radius: 18, knockX: 500, knockY: 390 },
-    ultimateMove: { name: "Cryo Dome", text: "A cold shield expands and throws enemies backward.", type: "field", duration: 7, radius: 190 }
+    signature: { name: "Glacial Mirage", text: "Creates a fragile ice clone that roots attackers in freezing mist.", type: "clone" },
+    ultimateMove: { name: "Absolute Zero Domain", text: "Freezes the arena into a snowy valley that cripples speed and shatters armor.", type: "domain" }
   },
   shade: {
-    signature: { name: "Vanta Mark", text: "Shade Vanta sends a dark mark that sets up quick traps.", type: "star", damage: 7.8, speed: 950, radius: 14, wobble: 150 },
-    ultimateMove: { name: "Night Trap Protocol", text: "Shade's movement leaves shadow mines.", type: "mineShift", duration: 10, mines: 5 }
+    signature: { name: "Void Step", text: "Vanishes into floor shadows and reappears behind a target for a backstab.", type: "shadowStep" },
+    ultimateMove: { name: "Eclipse Execution", text: "Drops the arena into darkness while unseen blade strikes hit from every side.", type: "darkFlurry" }
   },
   lotus: {
-    signature: { name: "Petal Venom", text: "Lotus Arc releases a floating poison petal.", type: "poison", damage: 7.2, poison: 4.2, speed: 720, radius: 20, cloud: true },
-    ultimateMove: { name: "Lotus Downpour", text: "Toxic petals fall from the sky.", type: "rain", count: 15, damage: 7.8, poison: 4.2 }
+    signature: { name: "Petal Chakram", text: "Throws a pink hard-light boomerang that damages enemies and restores the user.", type: "chakram" },
+    ultimateMove: { name: "Celestial Bloom", text: "Plants a huge lotus that pulls enemies inward before a kinetic flash.", type: "pullBloom" }
   },
   iron: {
-    signature: { name: "Metro Hammer", text: "Iron Howl lunges with a short, brutal hammer hit.", type: "flare", damage: 14.5, knockX: 640, knockY: 610, lift: 480 },
-    ultimateMove: { name: "Iron Riot Mode", text: "Armor and power spike for a heavy brawler rush.", type: "overdrive", duration: 11, burst: 120 }
+    signature: { name: "Scrap Ripper", text: "Lunges with hydraulic wolf claws that tear armor apart.", type: "armorRend" },
+    ultimateMove: { name: "Apex Protocol", text: "A sonic roar stuns enemies before a feral rampage of unblockable hits.", type: "roarRampage" }
   },
   prism: {
-    signature: { name: "Prism Needle", text: "Prism Lux shoots a sharp glass-light needle.", type: "star", damage: 7.4, speed: 1020, radius: 13, pierceGlow: true },
-    ultimateMove: { name: "Mirror Mine Spiral", text: "Prism dashes leave bright mirror mines.", type: "mineShift", duration: 10, mines: 6 }
+    signature: { name: "Refraction Barrier", text: "Absorbs incoming projectiles and splits them into blinding light beams.", type: "reflectBarrier" },
+    ultimateMove: { name: "Spectrum Cannon", text: "Channels a floating prism into a tracking rainbow orbital laser.", type: "orbitalLaser" }
   },
   echo: {
-    signature: { name: "Bassline Zap", text: "Echo Drift shocks forward on a soundwave beat.", type: "bolt", damage: 8.4, dash: 1160, knockX: 660, knockY: 280 },
-    ultimateMove: { name: "Echo Rush", text: "Echo accelerates and fires quick sonic sparks.", type: "storm", duration: 8, bolts: 7 }
+    signature: { name: "Sonic Slipstream", text: "Dashes at mach speed and leaves an afterimage that explodes a moment later.", type: "afterimage" },
+    ultimateMove: { name: "Chrono-Acoustic Overdrive", text: "Hits everyone instantly, then delayed sonic impacts finish the combo.", type: "chronoSonic" }
   },
   lunar: {
-    signature: { name: "Moonwake", text: "Lunar Koi sends a smooth crescent wave.", type: "wave", damage: 6.8, speed: 610, radius: 30, drag: 0.5 },
-    ultimateMove: { name: "Lunar Shell", text: "A moon shield protects and knocks enemies away.", type: "field", duration: 6.8, radius: 182 }
+    signature: { name: "Gravity Geyser", text: "Summons water and inverted gravity to lift enemies helplessly upward.", type: "geyser" },
+    ultimateMove: { name: "Tide of the Crescent", text: "Calls down an ethereal koi that crashes into a crushing flood.", type: "koiFlood" }
   },
   blade: {
-    signature: { name: "Finch Dive", text: "Blade Finch cuts forward with a fast aerial dash.", type: "bolt", damage: 8.8, dash: 1080, knockX: 600, knockY: 360 },
-    ultimateMove: { name: "Skyblade Sprint", text: "Blade becomes faster and throws cutting sparks.", type: "storm", duration: 8, bolts: 6 }
+    signature: { name: "Feather Darts", text: "Backflips while throwing steel feathers that pin enemies in place.", type: "feathers" },
+    ultimateMove: { name: "Thousand-Wing Tornado", text: "Becomes a blade hurricane that shreds enemies and deflects attacks.", type: "bladeTornado" }
   },
   quake: {
-    signature: { name: "Fault Uppercut", text: "Quake Unit cracks the floor with a vertical blast.", type: "flare", damage: 13.6, knockX: 500, knockY: 810, lift: 600 },
-    ultimateMove: { name: "Seismic Lockdown", text: "A shock field keeps enemies away.", type: "field", duration: 6, radius: 170 }
+    signature: { name: "Faultline Stomp", text: "Sends a tracking underground shockwave that erupts beneath the target.", type: "trackingEruption" },
+    ultimateMove: { name: "Tectonic Collapse", text: "Fractures the ground and erupts stalagmites across the arena.", type: "fissures" }
   },
   nova: {
-    signature: { name: "Solar Spear", text: "Nova Saint launches a hot spear of light.", type: "star", damage: 9, speed: 930, radius: 16, knockX: 590, knockY: 390 },
-    ultimateMove: { name: "Supernova Drive", text: "Nova flares into a temporary max-power state.", type: "overdrive", duration: 9.5, burst: 140 }
+    signature: { name: "Comet Shield", text: "Wraps the user in stardust invulnerability that burns nearby enemies.", type: "cometShield" },
+    ultimateMove: { name: "Supernova Salvation", text: "Blasts enemies away with cosmic light while healing the user.", type: "supernovaHeal" }
   },
   glitch: {
-    signature: { name: "Hex Packet", text: "Glitch Hex fires a jittering data bolt.", type: "star", damage: 7.6, speed: 980, radius: 15, wobble: 210 },
-    ultimateMove: { name: "Error Mine Loop", text: "Glitch dashes create unstable digital mines.", type: "mineShift", duration: 10, mines: 5 }
+    signature: { name: "Corrupt Code", text: "Fires a jagged packet that randomly silences, slows, or weakens defense.", type: "corruptCode" },
+    ultimateMove: { name: "Fatal Exception", text: "Creates a glitch zone that damages enemies and reverses their controls.", type: "glitchZone" }
   },
   aurora: {
-    signature: { name: "Ribbon Wave", text: "Aurora Nyx throws a glowing ribbon of pressure.", type: "wave", damage: 6.9, speed: 680, radius: 29, drag: 0.46 },
-    ultimateMove: { name: "Aurora Guard", text: "A luminous guard ring knocks enemies back.", type: "field", duration: 6.5, radius: 176 }
+    signature: { name: "Magnetic Lullaby", text: "Sends a hypnotic neon wave that puts enemies to sleep.", type: "sleepWave" },
+    ultimateMove: { name: "Polar Night's Wrath", text: "Summons an aurora storm that fires homing electromagnetic lightning.", type: "auroraStorm" }
   },
   reef: {
-    signature: { name: "Coral Surge", text: "Reef Breaker sends a coral wave across the floor.", type: "wave", damage: 7.4, speed: 590, radius: 31, drag: 0.48 },
-    ultimateMove: { name: "Reef Toxic Bloom", text: "Poison coral drops bloom from above.", type: "rain", count: 14, damage: 8, poison: 4 }
+    signature: { name: "Coral Carapace", text: "Hardens into jagged coral armor that reduces and reflects melee damage.", type: "coralArmor" },
+    ultimateMove: { name: "Trench Leviathan Slam", text: "Crashes down into an arena-wide tsunami that stuns and throws enemies.", type: "tsunami" }
   },
   onyx: {
-    signature: { name: "Crown Breaker", text: "Onyx Crown swings a royal heavy strike.", type: "flare", damage: 15.2, knockX: 700, knockY: 570, lift: 430 },
-    ultimateMove: { name: "Royal Overdrive", text: "Onyx becomes a slow but terrifying power king.", type: "overdrive", duration: 11, burst: 120 }
+    signature: { name: "Obsidian Spike", text: "Erupts a black volcanic-glass pillar beneath the target.", type: "obsidianSpike" },
+    ultimateMove: { name: "Reign of the Black Jewel", text: "Drops a colossal onyx throne that pins enemies with gravity.", type: "gravityThrone" }
   },
   pulse: {
-    signature: { name: "Mako Spark", text: "Pulse Mako blasts forward in a sharp bio-electric dash.", type: "bolt", damage: 8.2, dash: 1210, knockX: 630, knockY: 250 },
-    ultimateMove: { name: "Neon Speedline", text: "Pulse hits maximum speed and fires light bolts.", type: "storm", duration: 8.5, bolts: 8 }
+    signature: { name: "Electro-Bite", text: "Snaps twin electric daggers shut in a dash that drains ultimate energy.", type: "energyDrainDash" },
+    ultimateMove: { name: "Blood in the Water", text: "Bounces between enemies in a frenzy of chain-lightning physical strikes.", type: "chainFrenzy" }
   },
   spectra: {
-    signature: { name: "Ghost Lens", text: "Spectra Vale fires a pale lens that clips enemies.", type: "star", damage: 7.7, speed: 940, radius: 15, wobble: 90 },
-    ultimateMove: { name: "Specter Mine Veil", text: "Spectra dashes leave ghost mines behind.", type: "mineShift", duration: 10, mines: 5 }
+    signature: { name: "Phantom Phase", text: "Turns ethereal, dodging attacks while draining foes passed through.", type: "phaseDrain" },
+    ultimateMove: { name: "Veil of the Beyond", text: "Opens a rift that releases phantoms to drain enemies' ultimate energy.", type: "phantomRift" }
   },
   cipher: {
-    signature: { name: "Code Venom", text: "Cipher Rex sends encrypted poison straight ahead.", type: "poison", damage: 7.6, poison: 4.4, speed: 790, radius: 17, cloud: true },
-    ultimateMove: { name: "Cipher Rain", text: "Encrypted venom falls in a tight pattern.", type: "rain", count: 13, damage: 8.2, poison: 4.4 }
+    signature: { name: "Holographic Jaw", text: "Projects a digital T-Rex skull bite that marks targets and blocks stealth.", type: "trackingBite" },
+    ultimateMove: { name: "Extinction.EXE", text: "Calls encrypted meteor data that locks abilities on impact.", type: "dataMeteor" }
   },
   magma: {
-    signature: { name: "Core Slam", text: "Magma Rook rises with molten armor and impact.", type: "flare", damage: 14, knockX: 570, knockY: 740, lift: 620 },
-    ultimateMove: { name: "Magma Crown Drive", text: "Magma's core overheats into max-power armor.", type: "overdrive", duration: 10.5, burst: 125 }
+    signature: { name: "Basalt Barricade", text: "Raises a magma wall that blocks attacks, then bursts into shrapnel.", type: "basaltWall" },
+    ultimateMove: { name: "Eruption Fortress", text: "Becomes a walking volcano with armor, lava pools, and falling boulders.", type: "volcanoMode" }
   },
   zephyr: {
-    signature: { name: "Gale Cutter", text: "Zephyr Nine throws a slicing wind crescent.", type: "wave", damage: 6.6, speed: 720, radius: 27, drag: 0.54 },
-    ultimateMove: { name: "Tailwind Rush", text: "Zephyr becomes extremely fast and fires wind bolts.", type: "storm", duration: 8, bolts: 7 }
+    signature: { name: "Gale Clone", text: "Backsteps and leaves a pressure clone that explodes into an upward gust.", type: "windClone" },
+    ultimateMove: { name: "Category Nine Hurricane", text: "Summons eight clones so all nine strike inside a crushing vortex.", type: "cloneVortex" }
   }
 };
 
@@ -644,6 +644,7 @@ let rival = null;
 let rivals = [];
 let projectiles = [];
 let clouds = [];
+let arenaEffects = [];
 let particles = [];
 let cards = [];
 let buttons = [];
@@ -790,6 +791,22 @@ function makeFighter(index, x, y, isBot) {
     speedMode: 0,
     forceField: 0,
     fieldHitCooldown: 0,
+    rootTimer: 0,
+    slowTimer: 0,
+    slowFactor: 1,
+    armorBreak: 0,
+    silence: 0,
+    reverseControls: 0,
+    sleep: 0,
+    burn: 0,
+    burnTick: 0,
+    phase: 0,
+    shadowHidden: 0,
+    coralArmor: 0,
+    cometShield: 0,
+    refractionBarrier: 0,
+    bladeTornado: 0,
+    tracking: 0,
     respawnTimer: 0,
     aiTimer: 0,
     aiInput: blankInput(),
@@ -878,6 +895,7 @@ function startMatch() {
   rivals = [];
   projectiles = [];
   clouds = [];
+  arenaEffects = [];
   particles = [];
   roundTime = 0;
   musicTimer = 0;
@@ -899,6 +917,7 @@ function startStoryIntro() {
   storyResult = "";
   projectiles = [];
   clouds = [];
+  arenaEffects = [];
   particles = [];
   winner = null;
   paused = false;
@@ -931,6 +950,7 @@ function startStoryBattle() {
   rival = rivals[0];
   projectiles = [];
   clouds = [];
+  arenaEffects = [];
   particles = [];
   roundTime = 0;
   musicTimer = 0;
@@ -957,6 +977,7 @@ function backToSelect() {
   winner = null;
   projectiles = [];
   clouds = [];
+  arenaEffects = [];
   particles = [];
 }
 
@@ -1028,6 +1049,7 @@ function update(dt) {
   updateFighter(rival, rInput, player, dt);
   resolveMelee(player, rival);
   resolveMelee(rival, player);
+  updateArenaEffects(dt);
   updateProjectiles(dt);
   updateClouds(dt);
   updateParticles(dt);
@@ -1080,6 +1102,7 @@ function updateStoryFight(dt) {
     resolveMelee(player, bot);
     resolveMelee(bot, player);
   }
+  updateArenaEffects(dt);
   updateProjectiles(dt);
   updateClouds(dt);
   updateParticles(dt);
@@ -1238,6 +1261,20 @@ function updateFighter(f, input, opponent, dt) {
   f.speedMode = Math.max(0, f.speedMode - dt);
   f.forceField = Math.max(0, f.forceField - dt);
   f.fieldHitCooldown = Math.max(0, f.fieldHitCooldown - dt);
+  f.rootTimer = Math.max(0, f.rootTimer - dt);
+  f.slowTimer = Math.max(0, f.slowTimer - dt);
+  f.armorBreak = Math.max(0, f.armorBreak - dt);
+  f.silence = Math.max(0, f.silence - dt);
+  f.reverseControls = Math.max(0, f.reverseControls - dt);
+  f.sleep = Math.max(0, f.sleep - dt);
+  f.burn = Math.max(0, f.burn - dt);
+  f.phase = Math.max(0, f.phase - dt);
+  f.shadowHidden = Math.max(0, f.shadowHidden - dt);
+  f.coralArmor = Math.max(0, f.coralArmor - dt);
+  f.cometShield = Math.max(0, f.cometShield - dt);
+  f.refractionBarrier = Math.max(0, f.refractionBarrier - dt);
+  f.bladeTornado = Math.max(0, f.bladeTornado - dt);
+  f.tracking = Math.max(0, f.tracking - dt);
   f.ultimateMeter = clamp(f.ultimateMeter + dt * 5.5 * statValue(char, "meter"), 0, 100);
   f.jumpBuffer = input.jump ? 0.14 : Math.max(0, f.jumpBuffer - dt);
   f.attackBuffer = input.light ? 0.12 : Math.max(0, f.attackBuffer - dt);
@@ -1257,6 +1294,40 @@ function updateFighter(f, input, opponent, dt) {
     }
   } else {
     f.poisonTick = 0;
+  }
+
+  if (f.burn > 0) {
+    f.burnTick += dt;
+    if (f.burnTick > 0.34) {
+      f.burnTick = 0;
+      f.damage += 1.4;
+      f.flash = 0.08;
+      puff(f.x + rand(-18, 18), f.y + rand(-38, 12), "#ff9a36", 8);
+    }
+  } else {
+    f.burnTick = 0;
+  }
+
+  if (f.sleep > 0) {
+    input = blankInput();
+    f.stun = Math.max(f.stun, 0.08);
+    f.vx *= Math.pow(0.02, dt);
+  } else if (f.reverseControls > 0) {
+    const left = input.left;
+    input.left = input.right;
+    input.right = left;
+  }
+  if (f.silence > 0) {
+    input.special = false;
+    input.ultimate = false;
+  }
+  if (f.rootTimer > 0) {
+    input.left = false;
+    input.right = false;
+    input.jump = false;
+    input.jumpHeld = false;
+    input.dash = false;
+    f.vx *= Math.pow(0.025, dt);
   }
 
   if (f.stun <= 0) {
@@ -1373,6 +1444,8 @@ function effectiveSpeed(f) {
   let speed = f.character.stats.speed;
   if (f.overdrive > 0) speed = 690;
   if (f.speedMode > 0) speed *= 2;
+  if (f.slowTimer > 0) speed *= f.slowFactor || 0.45;
+  if (f.rootTimer > 0 || f.sleep > 0) speed = Math.min(speed, 80);
   return speed;
 }
 
@@ -1387,8 +1460,10 @@ function effectivePower(f) {
 }
 
 function effectiveDefense(f) {
-  if (f.overdrive > 0) return 1.4;
-  return statValue(f.character, "defense");
+  let defense = f.overdrive > 0 ? 1.4 : statValue(f.character, "defense");
+  if (f.armorBreak > 0) defense *= 0.72;
+  if (f.cometShield > 0) defense *= 1.55;
+  return defense;
 }
 
 function statValue(character, key) {
@@ -1399,23 +1474,543 @@ function chargeUltimate(f, amount) {
   f.ultimateMeter = clamp(f.ultimateMeter + amount * statValue(f.character, "meter"), 0, 100);
 }
 
-function dropMine(f) {
+function launchProjectile(f, options) {
+  const range = statValue(f.character, "range");
+  const direction = options.direction ?? f.facing;
+  projectiles.push({
+    type: options.type,
+    owner: f,
+    moveName: options.moveName || f.character.signature?.name || f.character.name,
+    x: f.x + direction * (options.offsetX ?? 44),
+    y: f.y + (options.offsetY ?? -24),
+    vx: direction * (options.speed ?? 760) * range,
+    vy: options.vy ?? 0,
+    r: options.radius ?? 16,
+    life: options.life ?? 1.05,
+    damage: options.damage ?? 7,
+    color: options.color || f.character.palette.trim,
+    poison: options.poison || 0,
+    knockX: options.knockX,
+    knockY: options.knockY,
+    drag: options.drag,
+    cloud: options.cloud || false,
+    extraStun: options.extraStun || 0,
+    pull: options.pull || 0,
+    gravity: options.gravity,
+    split: options.split || 0,
+    pulse: options.pulse
+  });
+}
+
+function burstHit(f, target, options) {
+  if (!target) return;
+  const range = statValue(f.character, "range");
+  if (options.lift) f.vy = Math.min(f.vy, -options.lift);
+  if (options.push) f.vx += f.facing * options.push;
+  const hitbox = {
+    x: f.x + f.facing * (options.offsetX || 42) * range,
+    y: f.y + (options.offsetY || -44),
+    w: options.w || 126,
+    h: options.h || 116
+  };
+  specialHit(f, target, hitbox, options.damage || 10, options.knockX || 520, options.knockY || 520, options.poison || 0);
+  burst(f.x + f.facing * (options.fx || 38), f.y + (options.fy || -34), f.character.palette.trim, options.burst || 28, options.speed || 4);
+}
+
+function rainAttack(f, target, options) {
+  const count = options.count || 12;
+  const center = target || f;
+  for (let i = 0; i < count; i += 1) {
+    const x = clamp(center.x + rand(-(options.spread || 410), options.spread || 410), 80, WIDTH - 80);
+    projectiles.push({
+      type: "venomBlob",
+      owner: f,
+      moveName: options.moveName || f.character.ultimateMove?.name,
+      x,
+      y: -60 - i * (options.step || 32),
+      vx: rand(-(options.drift || 35), options.drift || 35),
+      vy: rand(options.minSpeed || 540, options.maxSpeed || 780),
+      r: rand(options.minRadius || 16, options.maxRadius || 28),
+      life: options.life || 3.2,
+      damage: options.damage || 8,
+      poison: options.poison || 0,
+      cloud: options.cloud ?? true,
+      color: options.color || f.character.palette.trim
+    });
+  }
+  burst(f.x, f.y - 70, f.character.palette.trim, options.burst || 70, 6);
+}
+
+function mineShift(f, options = {}) {
+  f.mineMode = options.duration || 10;
+  f.mineDropCooldown = 0;
+  for (let i = 0; i < (options.mines || 3); i += 1) {
+    dropMine(f, { offset: -34 - i * 12, damage: options.damage || 9, radius: options.radius || 22 });
+  }
+  trail(f.x, f.y - 20, f.character.palette.trim, options.trail || 44);
+}
+
+function overdriveBurst(f, options = {}) {
+  f.overdrive = options.duration || 10;
+  f.vx += f.facing * (options.push || 320);
+  f.vy = Math.min(f.vy, -(options.lift || 220));
+  burst(f.x, f.y - 40, f.character.palette.trim, options.burst || 110, 7);
+}
+
+function fieldBurst(f, options = {}) {
+  f.forceField = options.duration || 6;
+  f.fieldRadius = options.radius || 165;
+  f.invuln = Math.max(f.invuln, options.invuln || 0.35);
+  burst(f.x, f.y - 20, f.character.palette.trim, options.burst || 80, 5);
+}
+
+function stormBurst(f, options = {}) {
+  f.speedMode = options.duration || 8;
+  const bolts = options.bolts || 7;
+  for (let i = 0; i < bolts; i += 1) {
+    projectiles.push({
+      type: "lightning",
+      owner: f,
+      moveName: options.moveName || f.character.ultimateMove?.name,
+      x: f.x + f.facing * (45 + i * 26),
+      y: f.y - 60 + i * (options.stepY || 14),
+      vx: f.facing * ((options.speed || 900) + i * 70),
+      vy: rand(-(options.spreadY || 80), options.spreadY || 80),
+      r: options.radius || 16,
+      life: options.life || 0.92,
+      damage: options.damage || 7,
+      color: options.color || f.character.palette.trim
+    });
+  }
+  trail(f.x, f.y - 12, f.character.palette.trim, options.trail || 80);
+}
+
+function radialShots(f, options = {}) {
+  const count = options.count || 6;
+  for (let i = 0; i < count; i += 1) {
+    const angle = -Math.PI / 2 + (i / Math.max(1, count - 1)) * Math.PI;
+    projectiles.push({
+      type: options.type || "star",
+      owner: f,
+      moveName: options.moveName || f.character.ultimateMove?.name,
+      x: f.x,
+      y: f.y - 34,
+      vx: Math.cos(angle) * (options.speed || 760),
+      vy: Math.sin(angle) * (options.speed || 760) * 0.55,
+      r: options.radius || 14,
+      life: options.life || 0.9,
+      damage: options.damage || 7,
+      color: options.color || f.character.palette.trim,
+      knockX: options.knockX,
+      knockY: options.knockY,
+      drag: options.drag
+    });
+  }
+}
+
+function dropMine(f, options = {}) {
   projectiles.push({
     type: "mine",
     owner: f,
-    x: f.x - f.facing * 34,
+    moveName: f.character.ultimateMove?.name || f.character.signature?.name,
+    x: f.x - f.facing * (options.offset ?? 34),
     y: f.y + f.h / 2 - 10,
     vx: 0,
     vy: 0,
-    r: 22,
-    life: 7,
-    damage: 9,
-    color: f.character.palette.trim,
+    r: options.radius || 22,
+    life: options.life || 7,
+    damage: options.damage || 9,
+    color: options.color || f.character.palette.trim,
     armed: 0.25,
     pulse: 0
   });
   f.mineDropCooldown = 0.42;
   puff(f.x - f.facing * 34, f.y + f.h / 2 - 12, f.character.palette.trim, 12);
+}
+
+function addArenaEffect(effect) {
+  arenaEffects.push({
+    age: 0,
+    life: effect.life ?? 1,
+    tick: effect.tick ?? 0,
+    hit: new Set(),
+    ...effect
+  });
+}
+
+function activeEnemiesFor(owner) {
+  return enemiesFor(owner).filter((enemy) => enemy && enemy.respawnTimer <= 0 && enemy.stocks > 0);
+}
+
+function setDebuff(target, debuff = {}) {
+  if (!target || target.respawnTimer > 0) return;
+  if (debuff.root) target.rootTimer = Math.max(target.rootTimer || 0, debuff.root);
+  if (debuff.slow) {
+    target.slowTimer = Math.max(target.slowTimer || 0, debuff.slow);
+    target.slowFactor = Math.min(target.slowFactor || 1, debuff.slowFactor || 0.45);
+  }
+  if (debuff.armorBreak) target.armorBreak = Math.max(target.armorBreak || 0, debuff.armorBreak);
+  if (debuff.silence) target.silence = Math.max(target.silence || 0, debuff.silence);
+  if (debuff.reverse) target.reverseControls = Math.max(target.reverseControls || 0, debuff.reverse);
+  if (debuff.sleep) target.sleep = Math.max(target.sleep || 0, debuff.sleep);
+  if (debuff.burn) target.burn = Math.max(target.burn || 0, debuff.burn);
+  if (debuff.tracking) target.tracking = Math.max(target.tracking || 0, debuff.tracking);
+}
+
+function applyAreaHit(owner, x, y, radius, damage, kbX = 540, kbY = 360, debuff = {}) {
+  for (const enemy of activeEnemiesFor(owner)) {
+    const distance = Math.hypot(enemy.x - x, enemy.y - y);
+    if (distance > radius + 36) continue;
+    const direction = Math.sign(enemy.x - x || owner.facing || 1);
+    const fakeAttacker = { x, y, facing: direction, character: owner.character };
+    applyHit(fakeAttacker, enemy, damage, kbX, kbY, debuff.poison || 0);
+    setDebuff(enemy, debuff);
+  }
+}
+
+function pullEnemies(owner, x, y, radius, force, dt) {
+  for (const enemy of activeEnemiesFor(owner)) {
+    const dx = x - enemy.x;
+    const dy = y - enemy.y;
+    const distance = Math.hypot(dx, dy);
+    if (distance > radius || distance < 1) continue;
+    enemy.vx += dx / distance * force * dt;
+    enemy.vy += dy / distance * force * dt;
+  }
+}
+
+function makeSlashEffect(owner, x, y, radius, color, life = 0.22) {
+  addArenaEffect({ type: "slashFlash", owner, x, y, r: radius, color, life });
+  burst(x, y, color, 18, 3.4);
+}
+
+function spawnFan(owner, type, count, baseSpeed, options = {}) {
+  const spread = options.spread ?? 0.52;
+  for (let i = 0; i < count; i += 1) {
+    const t = count === 1 ? 0.5 : i / (count - 1);
+    const angle = (t - 0.5) * spread;
+    projectiles.push({
+      type,
+      owner,
+      moveName: options.moveName,
+      x: owner.x + owner.facing * (options.offsetX ?? 42),
+      y: owner.y + (options.offsetY ?? -36),
+      vx: owner.facing * Math.cos(angle) * baseSpeed,
+      vy: Math.sin(angle) * baseSpeed - (options.lift ?? 0),
+      r: options.radius ?? 12,
+      life: options.life ?? 0.95,
+      damage: options.damage ?? 5,
+      color: options.color || owner.character.palette.trim,
+      knockX: options.knockX,
+      knockY: options.knockY,
+      root: options.root,
+      burn: options.burn,
+      silence: options.silence
+    });
+  }
+}
+
+function updateArenaEffects(dt) {
+  for (let i = arenaEffects.length - 1; i >= 0; i -= 1) {
+    const e = arenaEffects[i];
+    e.age += dt;
+    e.life -= dt;
+    if (e.followOwner && e.owner) {
+      e.x = e.owner.x;
+      e.y = e.owner.y + (e.followOffsetY || 0);
+    }
+
+    if (e.type === "fireTrail") {
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.18;
+        const minX = Math.min(e.x1, e.x2) - 28;
+        const maxX = Math.max(e.x1, e.x2) + 28;
+        for (const enemy of activeEnemiesFor(e.owner)) {
+          const inTrail = enemy.x > minX && enemy.x < maxX && Math.abs(enemy.y - e.y) < e.h;
+          if (!inTrail) continue;
+          enemy.damage += 1.9;
+          setDebuff(enemy, { burn: 1.3 });
+          enemy.flash = 0.08;
+          puff(enemy.x, enemy.y - 18, e.color, 7);
+        }
+      }
+    }
+
+    if (e.type === "clone" || e.type === "windClone") {
+      for (const enemy of activeEnemiesFor(e.owner)) {
+        const distance = Math.hypot(enemy.x - e.x, enemy.y - e.y);
+        const triggered = distance < e.r || (enemy.attackTimer > 0 && distance < e.r + 55);
+        if (!triggered) continue;
+        const debuff = e.type === "clone"
+          ? { root: 1.2, slow: 1.8, slowFactor: 0.28 }
+          : { root: 0.35 };
+        setDebuff(enemy, debuff);
+        enemy.vy = Math.min(enemy.vy, e.type === "clone" ? -220 : -650);
+        enemy.vx += Math.sign(enemy.x - e.x || 1) * (e.type === "clone" ? 110 : 420);
+        burst(e.x, e.y - 24, e.color, e.type === "clone" ? 34 : 42, 4.6);
+        e.life = 0;
+      }
+    }
+
+    if (e.type === "delayedExplosion") {
+      e.delay -= dt;
+      if (e.delay <= 0) {
+        applyAreaHit(e.owner, e.x, e.y, e.r, e.damage, e.kbX, e.kbY, { burn: e.burn || 1.8 });
+        burst(e.x, e.y, e.color, 80, 7);
+        shake = Math.max(shake, 18);
+        e.life = 0;
+      }
+    }
+
+    if (e.type === "iceDomain") {
+      e.tick -= dt;
+      for (const enemy of activeEnemiesFor(e.owner)) {
+        setDebuff(enemy, { slow: 0.32, slowFactor: 0.28, armorBreak: 0.45 });
+      }
+      if (e.tick <= 0) {
+        e.tick = 0.5;
+        for (const enemy of activeEnemiesFor(e.owner)) {
+          enemy.damage += 1.6;
+          puff(enemy.x, enemy.y - 32, e.color, 6);
+        }
+      }
+    }
+
+    if (e.type === "lotusBloom") {
+      pullEnemies(e.owner, e.x, e.y, e.r, 1050, dt);
+      e.delay -= dt;
+      if (e.delay <= 0) {
+        applyAreaHit(e.owner, e.x, e.y, e.r, 18, 880, 540, {});
+        burst(e.x, e.y - 20, e.color, 110, 8);
+        shake = Math.max(shake, 20);
+        e.life = 0;
+      }
+    }
+
+    if (e.type === "afterimageBomb") {
+      e.delay -= dt;
+      if (e.delay <= 0) {
+        applyAreaHit(e.owner, e.x, e.y, e.r, e.damage || 9, 620, 420, {});
+        burst(e.x, e.y - 20, e.color, 54, 6);
+        e.life = 0;
+      }
+    }
+
+    if (e.type === "geyser") {
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.12;
+        for (const enemy of activeEnemiesFor(e.owner)) {
+          if (Math.hypot(enemy.x - e.x, enemy.y - e.y) > e.r) continue;
+          enemy.vy = Math.min(enemy.vy, -560);
+          enemy.rootTimer = Math.max(enemy.rootTimer, 0.22);
+          enemy.damage += 0.8;
+          puff(enemy.x, enemy.y, e.color, 5);
+        }
+      }
+    }
+
+    if (e.type === "groundEruption") {
+      e.delay -= dt;
+      e.x += (e.targetX - e.x) * clamp(dt * 4.2, 0, 1);
+      if (e.delay <= 0) {
+        applyAreaHit(e.owner, e.targetX, FLOOR_Y - 40, e.r, e.damage || 12, 520, 780, {});
+        burst(e.targetX, FLOOR_Y - 44, e.color, 62, 6);
+        shake = Math.max(shake, 15);
+        e.life = 0;
+      }
+    }
+
+    if (e.type === "cometShield") {
+      e.owner.cometShield = Math.max(e.owner.cometShield, 0.08);
+      for (const enemy of activeEnemiesFor(e.owner)) {
+        if (Math.hypot(enemy.x - e.x, enemy.y - e.y) < e.r) {
+          enemy.damage += 1.1 * dt * 8;
+          setDebuff(enemy, { burn: 1 });
+        }
+      }
+    }
+
+    if (e.type === "glitchZone") {
+      e.tick -= dt;
+      for (const enemy of activeEnemiesFor(e.owner)) {
+        if (Math.hypot(enemy.x - e.x, enemy.y - e.y) > e.r) continue;
+        setDebuff(enemy, { reverse: 0.35, slow: 0.35, slowFactor: 0.62 });
+        if (e.tick <= 0) {
+          enemy.damage += 2.2;
+          enemy.flash = 0.08;
+          puff(enemy.x + rand(-20, 20), enemy.y - 20, e.color, 7);
+        }
+      }
+      if (e.tick <= 0) e.tick = 0.32;
+    }
+
+    if (e.type === "auroraStorm") {
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.28;
+        const target = activeEnemiesFor(e.owner).sort((a, b) => Math.hypot(a.x - e.x, a.y - e.y) - Math.hypot(b.x - e.x, b.y - e.y))[0];
+        if (target) {
+          const strikeX = target.x + rand(-18, 18);
+          applyAreaHit(e.owner, strikeX, target.y - 20, 74, 5.5, 540, 260, { sleep: 0.12 });
+          addArenaEffect({ type: "lightningStrike", owner: e.owner, x: strikeX, y: target.y, color: e.color, life: 0.2, r: 80 });
+          shake = Math.max(shake, 7);
+        }
+      }
+    }
+
+    if (e.type === "tornado") {
+      e.owner.bladeTornado = Math.max(e.owner.bladeTornado, 0.08);
+      pullEnemies(e.owner, e.x, e.y, e.r, 820, dt);
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.22;
+        applyAreaHit(e.owner, e.x, e.y, e.r, 3.8, 430, 420, {});
+      }
+    }
+
+    if (e.type === "fissures") {
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.3;
+        const x = clamp(e.x + rand(-e.r, e.r), 90, WIDTH - 90);
+        applyAreaHit(e.owner, x, FLOOR_Y - 44, 82, 5.4, 430, 650, { root: 0.18 });
+        addArenaEffect({ type: "spikeFlash", owner: e.owner, x, y: FLOOR_Y - 54, color: e.color, life: 0.35, r: 82 });
+      }
+    }
+
+    if (e.type === "oneShot") {
+      e.delay -= dt;
+      if (e.delay <= 0) {
+        applyAreaHit(e.owner, e.x, e.y, e.r, e.damage, e.kbX, e.kbY, e.debuff || {});
+        burst(e.x, e.y, e.color, e.burst || 90, e.speed || 7);
+        if (e.healOwner) e.owner.damage = Math.max(0, e.owner.damage - e.healOwner);
+        shake = Math.max(shake, e.shake || 16);
+        e.life = 0;
+      }
+    }
+
+    if (e.type === "orbitalLaser") {
+      if (e.target && e.target.respawnTimer <= 0) {
+        e.x += (e.target.x - e.x) * clamp(dt * 4, 0, 1);
+        e.y = e.target.y - 120;
+      }
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.18;
+        applyAreaHit(e.owner, e.x, e.y + 115, e.r, 2.7, 220, 160, { armorBreak: 0.45 });
+        trail(e.x, e.y + 20, e.color, 8);
+      }
+    }
+
+    if (e.type === "basaltWall") {
+      e.delay -= dt;
+      if (e.delay <= 0) {
+        for (let shard = -3; shard <= 3; shard += 1) {
+          projectiles.push({
+            type: "shrapnel",
+            owner: e.owner,
+            moveName: e.moveName,
+            x: e.x + e.owner.facing * 30,
+            y: e.y - 92 + shard * 13,
+            vx: e.owner.facing * (680 + Math.abs(shard) * 70),
+            vy: shard * 82 - 120,
+            r: 10,
+            life: 1.1,
+            damage: 5.8,
+            burn: 1.5,
+            color: e.color
+          });
+        }
+        burst(e.x, e.y - 40, e.color, 62, 5.8);
+        e.life = 0;
+      }
+    }
+
+    if (e.type === "lavaPool") {
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.25;
+        applyAreaHit(e.owner, e.x, e.y, e.r, 2.4, 260, 200, { burn: 1.2 });
+      }
+    }
+
+    if (e.type === "magmaFortress") {
+      e.owner.overdrive = Math.max(e.owner.overdrive, 0.08);
+      e.owner.coralArmor = Math.max(e.owner.coralArmor, 0.08);
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.42;
+        const lavaX = clamp(e.owner.x + rand(-180, 180), 90, WIDTH - 90);
+        addArenaEffect({ type: "lavaPool", owner: e.owner, x: lavaX, y: FLOOR_Y - 30, r: 70, color: e.color, life: 2.4, tick: 0 });
+        projectiles.push({
+          type: "boulder",
+          owner: e.owner,
+          moveName: e.moveName,
+          x: clamp(e.owner.x + rand(-360, 360), 80, WIDTH - 80),
+          y: -60,
+          vx: rand(-55, 55),
+          vy: rand(520, 760),
+          r: rand(18, 30),
+          life: 3,
+          damage: 8.4,
+          color: e.color,
+          burn: 2
+        });
+      }
+    }
+
+    if (e.type === "phaseAura") {
+      e.owner.phase = Math.max(e.owner.phase, 0.08);
+      for (const enemy of activeEnemiesFor(e.owner)) {
+        if (Math.hypot(enemy.x - e.x, enemy.y - e.y) > e.r) continue;
+        enemy.damage += 1.1;
+        e.owner.damage = Math.max(0, e.owner.damage - 0.8);
+        enemy.ultimateMeter = Math.max(0, enemy.ultimateMeter - 3);
+        puff(enemy.x, enemy.y - 24, e.color, 6);
+      }
+    }
+
+    if (e.type === "rift") {
+      e.tick -= dt;
+      if (e.tick <= 0) {
+        e.tick = 0.28;
+        for (const enemy of activeEnemiesFor(e.owner)) {
+          enemy.ultimateMeter = Math.max(0, enemy.ultimateMeter - 5);
+          enemy.damage += 1.5;
+          projectiles.push({
+            type: "phantom",
+            owner: e.owner,
+            moveName: e.moveName,
+            target: enemy,
+            x: e.x + rand(-e.r, e.r),
+            y: e.y + rand(-90, 90),
+            vx: 0,
+            vy: 0,
+            r: 14,
+            life: 2.2,
+            damage: 3,
+            color: e.color
+          });
+        }
+      }
+    }
+
+    if (e.type === "categoryNine") {
+      e.tick -= dt;
+      pullEnemies(e.owner, e.x, e.y, e.r, 1500, dt);
+      if (e.tick <= 0) {
+        e.tick = 0.16;
+        applyAreaHit(e.owner, e.x, e.y, e.r, 3.2, 360, 390, {});
+        makeSlashEffect(e.owner, e.x + rand(-70, 70), e.y + rand(-60, 30), 42, e.color, 0.16);
+      }
+    }
+
+    if (e.life <= 0) {
+      arenaEffects.splice(i, 1);
+    }
+  }
 }
 
 function startUltimate(f, opponent) {
@@ -1427,67 +2022,141 @@ function startUltimate(f, opponent) {
   freeze = Math.max(freeze, 0.08);
   shake = Math.max(shake, 16);
 
-  if (move.type === "rain" || f.character.ultimate === "venomRain") {
-    const count = move.count || 14;
-    for (let i = 0; i < count; i += 1) {
-      const x = clamp(target.x + rand(-420, 420), 80, WIDTH - 80);
-      projectiles.push({
-        type: "venomBlob",
-        owner: f,
-        moveName: move.name,
-        x,
-        y: -60 - i * 32,
-        vx: rand(-35, 35),
-        vy: rand(560, 760),
-        r: rand(18, 28),
-        life: 3.2,
-        damage: move.damage || 8,
-        poison: move.poison || 4.2,
-        color: f.character.palette.trim
-      });
-    }
-    burst(f.x, f.y - 70, f.character.palette.trim, 80, 6.5);
-  }
-
-  if (move.type === "mineShift" || f.character.ultimate === "mineShift") {
-    f.mineMode = move.duration || 10;
-    f.mineDropCooldown = 0;
-    for (let i = 0; i < (move.mines || 3); i += 1) dropMine(f);
-    trail(f.x, f.y - 20, f.character.palette.trim, 48);
-  }
-
-  if (move.type === "overdrive" || f.character.ultimate === "overdrive") {
-    f.overdrive = move.duration || 10;
-    f.vx += f.facing * 320;
-    f.vy = Math.min(f.vy, -220);
-    burst(f.x, f.y - 40, f.character.palette.trim, move.burst || 120, 7);
-  }
-
-  if (move.type === "field" || f.character.ultimate === "forceField") {
-    f.forceField = move.duration || 6;
-    f.fieldRadius = move.radius || 165;
-    f.invuln = Math.max(f.invuln, 0.35);
-    burst(f.x, f.y - 20, f.character.palette.trim, 90, 5);
-  }
-
-  if (move.type === "storm" || f.character.ultimate === "stormSprint") {
-    f.speedMode = move.duration || 8;
-    for (let i = 0; i < (move.bolts || 7); i += 1) {
-      projectiles.push({
-        type: "lightning",
-        owner: f,
-        moveName: move.name,
-        x: f.x + f.facing * (45 + i * 26),
-        y: f.y - 60 + i * 14,
-        vx: f.facing * (900 + i * 70),
-        vy: rand(-80, 80),
-        r: 16,
-        life: 0.92,
-        damage: move.damage || 7,
-        color: f.character.palette.trim
-      });
-    }
-    trail(f.x, f.y - 12, f.character.palette.trim, 90);
+  switch (f.character.id) {
+    case "vpeak":
+      rainAttack(f, target, { moveName: move.name, count: 18, damage: 8.5, poison: 4.8, spread: 460, drift: 45, cloud: true, burst: 90 });
+      break;
+    case "astra":
+      mineShift(f, { duration: 10, mines: 4, damage: 8, radius: 20, trail: 54 });
+      radialShots(f, { moveName: move.name, count: 5, type: "star", speed: 680, radius: 12, damage: 5.5 });
+      break;
+    case "forge":
+      overdriveBurst(f, { duration: 10, push: 380, lift: 260, burst: 140 });
+      radialShots(f, { moveName: move.name, count: 7, type: "venomBlob", speed: 500, radius: 18, damage: 6, color: f.character.palette.trim });
+      break;
+    case "tide":
+      fieldBurst(f, { duration: 6.5, radius: 188, burst: 100 });
+      launchProjectile(f, { type: "wave", moveName: move.name, offsetX: 60, offsetY: 8, speed: 760, radius: 36, damage: 7.2, drag: 0.35, life: 1.3 });
+      launchProjectile(f, { type: "wave", moveName: move.name, direction: -f.facing, offsetX: 60, offsetY: 8, speed: 760, radius: 36, damage: 7.2, drag: 0.35, life: 1.3 });
+      break;
+    case "volt":
+      stormBurst(f, { moveName: move.name, duration: 8.5, bolts: 10, speed: 1040, damage: 7.4, trail: 110 });
+      f.vx += f.facing * 650;
+      break;
+    case "ember":
+      for (const enemy of activeEnemiesFor(f)) {
+        f.x = clamp(enemy.x - f.facing * 55, 70, WIDTH - 70);
+        makeSlashEffect(f, enemy.x, enemy.y - 24, 76, f.character.palette.trim, 0.35);
+        enemy.flash = 0.16;
+        setDebuff(enemy, { burn: 2.4 });
+        addArenaEffect({ type: "delayedExplosion", owner: f, x: enemy.x, y: enemy.y - 24, r: 116, color: f.character.palette.trim, life: 1.1, delay: 0.78, damage: 16, kbX: 780, kbY: 520, burn: 2.6 });
+      }
+      f.invuln = Math.max(f.invuln, 0.65);
+      break;
+    case "frost":
+      addArenaEffect({ type: "iceDomain", owner: f, x: WIDTH / 2, y: FLOOR_Y - 120, r: WIDTH, color: f.character.palette.accent, life: 6.2, tick: 0 });
+      burst(WIDTH / 2, FLOOR_Y - 140, f.character.palette.accent, 90, 4.5);
+      break;
+    case "shade":
+      addArenaEffect({ type: "darkness", owner: f, x: WIDTH / 2, y: HEIGHT / 2, r: WIDTH, color: f.character.palette.trim, life: 1.9 });
+      for (const enemy of activeEnemiesFor(f)) {
+        for (let i = 0; i < 5; i += 1) {
+          addArenaEffect({ type: "delayedExplosion", owner: f, x: enemy.x + rand(-58, 58), y: enemy.y - 26 + rand(-38, 28), r: 54, color: f.character.palette.trim, life: 1.5, delay: 0.2 + i * 0.18, damage: 4.7, kbX: 390, kbY: 300 });
+        }
+      }
+      f.shadowHidden = Math.max(f.shadowHidden, 1.2);
+      f.invuln = Math.max(f.invuln, 1.2);
+      break;
+    case "lotus":
+      addArenaEffect({ type: "lotusBloom", owner: f, x: WIDTH / 2, y: FLOOR_Y - 125, r: 360, color: f.character.palette.trim, life: 2.8, delay: 2.1 });
+      break;
+    case "iron":
+      for (const enemy of activeEnemiesFor(f)) {
+        setDebuff(enemy, { sleep: 0.85, armorBreak: 2.2 });
+      }
+      addArenaEffect({ type: "categoryNine", owner: f, x: target.x, y: target.y - 20, r: 230, color: f.character.palette.trim, life: 1.7, tick: 0.08 });
+      f.overdrive = Math.max(f.overdrive, 5.5);
+      break;
+    case "prism":
+      addArenaEffect({ type: "orbitalLaser", owner: f, target, x: target.x, y: 120, r: 105, color: f.character.palette.accent, life: 3.2, tick: 0 });
+      break;
+    case "echo":
+      for (const enemy of activeEnemiesFor(f)) {
+        for (let i = 0; i < 4; i += 1) {
+          addArenaEffect({ type: "delayedExplosion", owner: f, x: enemy.x + rand(-28, 28), y: enemy.y - 24, r: 62, color: f.character.palette.trim, life: 1.3, delay: 0.18 + i * 0.14, damage: 4.5, kbX: 460, kbY: 270 });
+        }
+        addArenaEffect({ type: "afterimageBomb", owner: f, x: enemy.x, y: enemy.y, r: 98, color: f.character.palette.accent, life: 1.4, delay: 0.92, damage: 9.5 });
+      }
+      f.speedMode = Math.max(f.speedMode, 3);
+      break;
+    case "lunar":
+      addArenaEffect({ type: "oneShot", owner: f, x: target.x, y: FLOOR_Y - 90, r: 280, color: f.character.palette.accent, life: 1.4, delay: 0.72, damage: 18, kbX: 720, kbY: 680, burst: 120, speed: 8, shake: 22 });
+      addArenaEffect({ type: "geyser", owner: f, x: target.x, y: FLOOR_Y - 75, r: 240, color: f.character.palette.trim, life: 1.1, tick: 0 });
+      break;
+    case "blade":
+      addArenaEffect({ type: "tornado", owner: f, followOwner: true, followOffsetY: -42, x: f.x, y: f.y - 42, r: 180, color: f.character.palette.trim, life: 4.2, tick: 0 });
+      f.vy = Math.min(f.vy, -520);
+      f.invuln = Math.max(f.invuln, 0.45);
+      break;
+    case "quake":
+      addArenaEffect({ type: "fissures", owner: f, x: WIDTH / 2, y: FLOOR_Y - 40, r: 520, color: f.character.palette.trim, life: 3.5, tick: 0 });
+      for (const enemy of activeEnemiesFor(f)) setDebuff(enemy, { root: 0.5, armorBreak: 2 });
+      shake = Math.max(shake, 24);
+      break;
+    case "nova":
+      f.vy = Math.min(f.vy, -620);
+      addArenaEffect({ type: "oneShot", owner: f, x: f.x, y: f.y - 80, r: 420, color: f.character.palette.trim, life: 1.2, delay: 0.64, damage: 19, kbX: 920, kbY: 620, healOwner: 45, burst: 140, speed: 8.2, shake: 24 });
+      f.cometShield = Math.max(f.cometShield, 1.6);
+      break;
+    case "glitch":
+      addArenaEffect({ type: "glitchZone", owner: f, x: WIDTH / 2, y: FLOOR_Y - 160, r: 430, color: f.character.palette.trim, life: 5.2, tick: 0 });
+      break;
+    case "aurora":
+      addArenaEffect({ type: "auroraStorm", owner: f, x: WIDTH / 2, y: 110, r: WIDTH, color: f.character.palette.trim, life: 5, tick: 0 });
+      break;
+    case "reef":
+      f.vy = Math.min(f.vy, -720);
+      addArenaEffect({ type: "oneShot", owner: f, x: WIDTH / 2, y: FLOOR_Y - 70, r: 620, color: f.character.palette.trim, life: 1.2, delay: 0.58, damage: 16, kbX: 1180, kbY: 360, debuff: { sleep: 0.55 }, burst: 120, speed: 7.5, shake: 22 });
+      break;
+    case "onyx":
+      addArenaEffect({ type: "oneShot", owner: f, x: WIDTH / 2, y: FLOOR_Y - 95, r: 520, color: f.character.palette.trim, life: 1.45, delay: 0.82, damage: 18.5, kbX: 260, kbY: 260, debuff: { root: 1.4, armorBreak: 2.2 }, burst: 130, speed: 7.2, shake: 24 });
+      break;
+    case "pulse":
+      f.speedMode = Math.max(f.speedMode, 4);
+      for (const enemy of activeEnemiesFor(f)) {
+        for (let i = 0; i < 5; i += 1) {
+          addArenaEffect({ type: "delayedExplosion", owner: f, x: enemy.x + rand(-45, 45), y: enemy.y - 30, r: 58, color: f.character.palette.trim, life: 1.2, delay: 0.12 + i * 0.14, damage: 4.3, kbX: 500, kbY: 250 });
+        }
+        enemy.ultimateMeter = Math.max(0, enemy.ultimateMeter - 16);
+      }
+      break;
+    case "spectra":
+      addArenaEffect({ type: "rift", owner: f, x: WIDTH / 2, y: FLOOR_Y - 210, r: 430, color: f.character.palette.accent, life: 4.6, tick: 0, moveName: move.name });
+      f.phase = Math.max(f.phase, 1.2);
+      break;
+    case "cipher":
+      for (let i = 0; i < 18; i += 1) {
+        projectiles.push({ type: "dataMeteor", owner: f, moveName: move.name, x: clamp(target.x + rand(-440, 440), 80, WIDTH - 80), y: -70 - i * 30, vx: rand(-60, 60), vy: rand(560, 820), r: rand(15, 24), life: 3.4, damage: 7.2, color: f.character.palette.trim });
+      }
+      break;
+    case "magma":
+      addArenaEffect({ type: "magmaFortress", owner: f, followOwner: true, followOffsetY: -36, x: f.x, y: f.y - 36, r: 150, color: f.character.palette.trim, life: 6.2, tick: 0, moveName: move.name });
+      f.overdrive = Math.max(f.overdrive, 6.2);
+      break;
+    case "zephyr":
+      addArenaEffect({ type: "categoryNine", owner: f, x: target.x, y: target.y - 22, r: 245, color: f.character.palette.accent, life: 2.1, tick: 0 });
+      for (let i = 0; i < 8; i += 1) {
+        const angle = (i / 8) * Math.PI * 2;
+        addArenaEffect({ type: "windClone", owner: f, x: target.x + Math.cos(angle) * 150, y: target.y + Math.sin(angle) * 80, r: 55, color: f.character.palette.accent, life: 0.9 });
+      }
+      break;
+    default:
+      if (move.type === "rain") rainAttack(f, target, { moveName: move.name, count: move.count || 12, damage: move.damage || 8, poison: move.poison || 0 });
+      else if (move.type === "mineShift") mineShift(f, move);
+      else if (move.type === "overdrive") overdriveBurst(f, move);
+      else if (move.type === "field") fieldBurst(f, move);
+      else if (move.type === "storm") stormBurst(f, { ...move, moveName: move.name });
+      break;
   }
 }
 
@@ -1500,75 +2169,148 @@ function startSpecial(f, opponent) {
   f.specialTimer = 0.28;
   f.specialCooldown = (move.cooldown || 1.18) / control;
 
-  if (move.type === "poison") {
-    projectiles.push({
-      type: "poison",
-      owner: f,
-      moveName: move.name,
-      x: f.x + f.facing * 44,
-      y: f.y - 24,
-      vx: f.facing * (move.speed || 760) * range,
-      vy: -80,
-      r: (move.radius || 15) + 2 * range,
-      life: 1.02 + 0.14 * range,
-      damage: move.damage || 7,
-      poison: move.poison || 3.8,
-      color: char.palette.trim
-    });
-    puff(f.x + f.facing * 40, f.y - 26, char.palette.trim, 13);
-  }
-
-  if (move.type === "star") {
-    projectiles.push({
-      type: "star",
-      owner: f,
-      moveName: move.name,
-      x: f.x + f.facing * 44,
-      y: f.y - 34,
-      vx: f.facing * (move.speed || 870) * range,
-      vy: Math.sin(globalTime * 5) * (move.wobble || 80),
-      r: (move.radius || 14) + 2 * range,
-      life: 0.86 + 0.12 * range,
-      damage: move.damage || 8,
-      knockX: move.knockX || 560,
-      knockY: move.knockY || 340,
-      color: char.palette.trim
-    });
-    trail(f.x, f.y - 26, char.palette.trim, 18);
-  }
-
-  if (move.type === "flare") {
-    f.vy = Math.min(f.vy, -(move.lift || 680));
-    f.vx += f.facing * 220;
-    const hitbox = { x: f.x + f.facing * 38 * range, y: f.y - 54, w: 98 + 26 * range, h: 134 };
-    if (target) specialHit(f, target, hitbox, move.damage || 12, move.knockX || 520, move.knockY || 720, 0);
-    burst(f.x + f.facing * 42, f.y - 38, char.palette.trim, 34, 5);
-  }
-
-  if (move.type === "wave") {
-    projectiles.push({
-      type: "wave",
-      owner: f,
-      moveName: move.name,
-      x: f.x + f.facing * 46,
-      y: f.y + 10,
-      vx: f.facing * (move.speed || 620) * range,
-      vy: 0,
-      r: (move.radius || 24) + 4 * range,
-      life: 1.08 + 0.16 * range,
-      damage: move.damage || 6.5,
-      drag: move.drag || 0.55,
-      color: char.palette.trim
-    });
-    puff(f.x + f.facing * 36, f.y + 16, char.palette.trim, 18);
-  }
-
-  if (move.type === "bolt") {
-    f.vx = f.facing * (move.dash || 1040) * control;
-    f.invuln = Math.max(f.invuln, 0.1);
-    const hitbox = { x: f.x + f.facing * 64 * range, y: f.y - 26, w: 116 + 24 * range, h: 82 };
-    if (target) specialHit(f, target, hitbox, move.damage || 9, move.knockX || 650, move.knockY || 300, 0);
-    trail(f.x, f.y - 8, char.palette.trim, 32);
+  switch (char.id) {
+    case "vpeak":
+      launchProjectile(f, { type: "poison", moveName: move.name, offsetX: 48, offsetY: -28, speed: 820, vy: -90, radius: 20, life: 1.18, damage: 8.2, poison: 4.8, cloud: true });
+      launchProjectile(f, { type: "poison", moveName: move.name, offsetX: 30, offsetY: -8, speed: 620, vy: 90, radius: 13, life: 0.7, damage: 4.2, poison: 2.2, cloud: true });
+      break;
+    case "astra":
+      launchProjectile(f, { type: "star", moveName: move.name, offsetX: 48, offsetY: -36, speed: 940, vy: Math.sin(globalTime * 5) * 120, radius: 18, life: 1, damage: 8.6, knockX: 590, knockY: 360 });
+      dropMine(f, { offset: 42, damage: 5.5, radius: 15, life: 3.5 });
+      break;
+    case "forge":
+      burstHit(f, target, { damage: 13.2, knockX: 570, knockY: 770, lift: 720, push: 240, w: 126, h: 140, burst: 42, speed: 5.2 });
+      break;
+    case "tide":
+      launchProjectile(f, { type: "wave", moveName: move.name, offsetX: 52, offsetY: 8, speed: 680, radius: 32, life: 1.28, damage: 7.2, drag: 0.36, knockX: 430, knockY: 230 });
+      f.forceField = Math.max(f.forceField, 0.38);
+      f.fieldRadius = 92;
+      break;
+    case "volt":
+      f.vx = f.facing * 1140 * control;
+      f.invuln = Math.max(f.invuln, 0.14);
+      if (target) burstHit(f, target, { damage: 9.4, knockX: 720, knockY: 310, w: 142, h: 84, offsetY: -28, burst: 28 });
+      launchProjectile(f, { type: "lightning", moveName: move.name, offsetX: 78, offsetY: -58, speed: 960, vy: -40, radius: 13, life: 0.55, damage: 4.5 });
+      break;
+    case "ember": {
+      const startX = f.x;
+      f.vx = f.facing * 1180 * control;
+      f.invuln = Math.max(f.invuln, 0.12);
+      burstHit(f, target, { damage: 10.4, knockX: 620, knockY: 310, push: 170, w: 170, h: 88, offsetY: -28, burst: 28 });
+      addArenaEffect({ type: "fireTrail", owner: f, x1: startX, x2: startX + f.facing * 300, y: f.y - 30, h: 78, color: char.palette.trim, life: 2.2, tick: 0 });
+      break;
+    }
+    case "frost":
+      addArenaEffect({ type: "clone", owner: f, x: f.x, y: f.y, r: 74, color: char.palette.accent, life: 4.4 });
+      f.vx -= f.facing * 260;
+      f.invuln = Math.max(f.invuln, 0.12);
+      burst(f.x, f.y - 32, char.palette.accent, 28, 3);
+      break;
+    case "shade":
+      if (target) {
+        f.shadowHidden = 0.36;
+        f.invuln = Math.max(f.invuln, 0.42);
+        f.x = clamp(target.x - target.facing * 70, 70, WIDTH - 70);
+        f.y = Math.min(target.y, FLOOR_Y - f.h / 2);
+        f.facing = target.facing;
+        burstHit(f, target, { damage: 13.2, knockX: 760, knockY: 360, w: 132, h: 110, offsetY: -34, burst: 36, speed: 5.2 });
+      }
+      break;
+    case "lotus":
+      projectiles.push({ type: "chakram", owner: f, moveName: move.name, x: f.x + f.facing * 46, y: f.y - 34, vx: f.facing * 760, vy: -170, r: 24, life: 2.2, damage: 7.8, color: char.palette.trim, knockX: 470, knockY: 320 });
+      f.damage = Math.max(0, f.damage - 2.5);
+      break;
+    case "iron":
+      f.vx = f.facing * 760;
+      f.invuln = Math.max(f.invuln, 0.18);
+      burstHit(f, target, { damage: 13.8, knockX: 720, knockY: 430, w: 172, h: 110, offsetY: -24, burst: 38, speed: 4.8 });
+      if (target) setDebuff(target, { armorBreak: 2.2 });
+      break;
+    case "prism":
+      f.refractionBarrier = Math.max(f.refractionBarrier, 1.65);
+      addArenaEffect({ type: "refractionBarrier", owner: f, followOwner: true, followOffsetY: -34, x: f.x, y: f.y - 34, r: 120, color: char.palette.accent, life: 1.65 });
+      burst(f.x, f.y - 42, char.palette.accent, 30, 3.3);
+      break;
+    case "echo": {
+      const ghostX = f.x;
+      f.vx = f.facing * 1320 * control;
+      f.invuln = Math.max(f.invuln, 0.12);
+      addArenaEffect({ type: "afterimageBomb", owner: f, x: ghostX, y: f.y, r: 92, color: char.palette.trim, life: 1.2, delay: 0.62, damage: 9.5 });
+      break;
+    }
+    case "lunar":
+      addArenaEffect({ type: "geyser", owner: f, x: target ? target.x : f.x + f.facing * 170, y: target ? target.y : f.y, r: 88, color: char.palette.accent, life: 1.45, tick: 0 });
+      burst(target ? target.x : f.x + f.facing * 170, FLOOR_Y - 60, char.palette.accent, 34, 4);
+      break;
+    case "blade":
+      f.vx = -f.facing * 520;
+      f.vy = Math.min(f.vy, -440);
+      f.invuln = Math.max(f.invuln, 0.12);
+      spawnFan(f, "feather", 5, 820, { moveName: move.name, offsetY: -42, radius: 11, damage: 5.3, root: 0.75, color: char.palette.trim, spread: 0.7 });
+      break;
+    case "quake":
+      addArenaEffect({ type: "groundEruption", owner: f, x: f.x, targetX: target ? target.x : f.x + f.facing * 260, y: FLOOR_Y - 42, r: 95, color: char.palette.trim, life: 0.9, delay: 0.45, damage: 12.8 });
+      shake = Math.max(shake, 8);
+      break;
+    case "nova":
+      f.cometShield = Math.max(f.cometShield, 3.2);
+      addArenaEffect({ type: "cometShield", owner: f, followOwner: true, followOffsetY: -32, x: f.x, y: f.y - 32, r: 108, color: char.palette.trim, life: 3.2 });
+      f.damage = Math.max(0, f.damage - 4);
+      break;
+    case "glitch":
+      launchProjectile(f, { type: "glitch", moveName: move.name, offsetX: 48, offsetY: -34, speed: 880, vy: rand(-120, 120), radius: 18, life: 1.25, damage: 7.2, color: char.palette.trim });
+      break;
+    case "aurora":
+      launchProjectile(f, { type: "sleepWave", moveName: move.name, offsetX: 52, offsetY: -20, speed: 720, radius: 42, life: 1.35, damage: 3.2, color: char.palette.trim });
+      break;
+    case "reef":
+      f.coralArmor = Math.max(f.coralArmor, 3.4);
+      addArenaEffect({ type: "coralArmor", owner: f, followOwner: true, followOffsetY: -24, x: f.x, y: f.y - 24, r: 86, color: char.palette.trim, life: 3.4 });
+      burst(f.x, f.y - 22, char.palette.trim, 32, 3.8);
+      break;
+    case "onyx":
+      addArenaEffect({ type: "groundEruption", owner: f, x: target ? target.x : f.x + f.facing * 180, targetX: target ? target.x : f.x + f.facing * 180, y: FLOOR_Y - 42, r: 78, color: char.palette.trim, life: 0.7, delay: 0.28, damage: 12.2 });
+      break;
+    case "pulse":
+      f.vx = f.facing * 1260 * control;
+      f.invuln = Math.max(f.invuln, 0.12);
+      burstHit(f, target, { damage: 10.6, knockX: 720, knockY: 290, w: 146, h: 82, offsetY: -28, burst: 30 });
+      if (target) target.ultimateMeter = Math.max(0, target.ultimateMeter - 18);
+      break;
+    case "spectra":
+      f.phase = Math.max(f.phase, 1.45);
+      f.invuln = Math.max(f.invuln, 0.42);
+      addArenaEffect({ type: "phaseAura", owner: f, followOwner: true, followOffsetY: -24, x: f.x, y: f.y - 24, r: 82, color: char.palette.accent, life: 1.45 });
+      break;
+    case "cipher":
+      if (target) {
+        addArenaEffect({ type: "slashFlash", owner: f, x: target.x, y: target.y - 28, r: 88, color: char.palette.trim, life: 0.38 });
+        applyAreaHit(f, target.x, target.y - 28, 80, 9.4, 520, 350, { tracking: 4, silence: 0.55 });
+      }
+      break;
+    case "magma": {
+      const wallX = clamp(f.x + f.facing * 115, 80, WIDTH - 80);
+      addArenaEffect({ type: "basaltWall", owner: f, x: wallX, y: FLOOR_Y - 45, w: 74, h: 170, color: char.palette.trim, life: 3.1, delay: 3, moveName: move.name });
+      f.invuln = Math.max(f.invuln, 0.12);
+      break;
+    }
+    case "zephyr": {
+      const cloneX = f.x;
+      f.vx = -f.facing * 820;
+      f.invuln = Math.max(f.invuln, 0.14);
+      addArenaEffect({ type: "windClone", owner: f, x: cloneX, y: f.y, r: 82, color: char.palette.accent, life: 3.2 });
+      break;
+    }
+    default:
+      if (move.type === "poison") launchProjectile(f, { type: "poison", moveName: move.name, speed: move.speed || 760, radius: move.radius || 15, damage: move.damage || 7, poison: move.poison || 3.8, cloud: true });
+      if (move.type === "star") launchProjectile(f, { type: "star", moveName: move.name, speed: move.speed || 870, radius: move.radius || 14, damage: move.damage || 8, knockX: move.knockX || 560, knockY: move.knockY || 340 });
+      if (move.type === "wave") launchProjectile(f, { type: "wave", moveName: move.name, speed: move.speed || 620, radius: move.radius || 24, damage: move.damage || 6.5, drag: move.drag || 0.55 });
+      if (move.type === "flare") burstHit(f, target, { damage: move.damage || 12, knockX: move.knockX || 520, knockY: move.knockY || 720, lift: move.lift || 680, push: 220 });
+      if (move.type === "bolt") {
+        f.vx = f.facing * (move.dash || 1040) * control;
+        if (target) burstHit(f, target, { damage: move.damage || 9, knockX: move.knockX || 650, knockY: move.knockY || 300, w: 128, h: 82, offsetY: -26 });
+      }
+      break;
   }
 }
 
@@ -1597,10 +2339,76 @@ function specialHit(attacker, defender, hitbox, damage, kbX, kbY, poisonTime) {
   }
 }
 
+function handleProjectileDefenses(projectile) {
+  for (const fighter of allCombatants()) {
+    if (!fighter || fighter === projectile.owner || fighter.respawnTimer > 0) continue;
+    const distance = Math.hypot(projectile.x - fighter.x, projectile.y - fighter.y);
+    if (fighter.refractionBarrier > 0 && distance < 118) {
+      for (let i = -2; i <= 2; i += 1) {
+        projectiles.push({
+          type: "star",
+          owner: fighter,
+          moveName: "Refraction Barrier",
+          x: fighter.x + fighter.facing * 48,
+          y: fighter.y - 34 + i * 8,
+          vx: fighter.facing * (720 + Math.abs(i) * 70),
+          vy: i * 100,
+          r: 10,
+          life: 0.85,
+          damage: 4.8,
+          color: fighter.character.palette.accent,
+          knockX: 420,
+          knockY: 220
+        });
+      }
+      burst(fighter.x, fighter.y - 40, fighter.character.palette.trim, 34, 4.5);
+      return true;
+    }
+    if (fighter.bladeTornado > 0 && distance < 145) {
+      projectile.owner = fighter;
+      projectile.vx = -projectile.vx * 1.25 + fighter.facing * 140;
+      projectile.vy = -Math.abs(projectile.vy) - 80;
+      projectile.color = fighter.character.palette.trim;
+      burst(projectile.x, projectile.y, fighter.character.palette.trim, 18, 3);
+      return false;
+    }
+  }
+  for (const effect of arenaEffects) {
+    if (effect.type !== "basaltWall" || effect.owner === projectile.owner) continue;
+    const inWall = projectile.x > effect.x - effect.w / 2 && projectile.x < effect.x + effect.w / 2 && projectile.y > effect.y - effect.h && projectile.y < effect.y + 20;
+    if (inWall) {
+      burst(projectile.x, projectile.y, effect.color, 18, 3.2);
+      return true;
+    }
+  }
+  return false;
+}
+
 function applyHit(attacker, defender, damage, kbX, kbY, poisonTime) {
   if (defender.invuln > 0) return;
+  if (defender.phase > 0 || defender.shadowHidden > 0) {
+    defender.damage = Math.max(0, defender.damage - 0.4);
+    return;
+  }
+  let incomingDamage = damage;
+  if (defender.coralArmor > 0) {
+    incomingDamage *= 0.36;
+    if (attacker && attacker.damage !== undefined && Math.hypot((attacker.x || defender.x) - defender.x, (attacker.y || defender.y) - defender.y) < 170) {
+      attacker.damage += 4.2;
+      attacker.vx += Math.sign(attacker.x - defender.x || defender.facing || 1) * 380;
+      attacker.vy = Math.min(attacker.vy || 0, -260);
+      attacker.flash = 0.1;
+    }
+    burst(defender.x, defender.y - 28, defender.character.palette.trim, 20, 3.4);
+  }
+  if (defender.cometShield > 0) {
+    incomingDamage *= 0.45;
+    if (attacker && attacker.damage !== undefined && Math.hypot((attacker.x || defender.x) - defender.x, (attacker.y || defender.y) - defender.y) < 150) {
+      attacker.burn = Math.max(attacker.burn || 0, 1.8);
+    }
+  }
   const defense = effectiveDefense(defender);
-  const finalDamage = damage / defense;
+  const finalDamage = incomingDamage / defense;
   const scale = 1 + defender.damage / 95;
   const resistance = defender.character.stats.weight * clamp(defense, 0.82, 1.4);
   defender.damage += finalDamage;
@@ -1627,7 +2435,38 @@ function updateProjectiles(dt) {
     p.y += p.vy * dt;
     if (p.armed !== undefined) p.armed -= dt;
     if (p.pulse !== undefined) p.pulse += dt * 8;
-    p.vy += (p.type === "poison" || p.type === "venomBlob" ? 310 : p.type === "mine" ? 900 : 40) * dt;
+    if (p.type === "chakram") {
+      p.age = (p.age || 0) + dt;
+      if (p.age > 0.45) {
+        const dx = p.owner.x - p.x;
+        const dy = p.owner.y - 24 - p.y;
+        const distance = Math.hypot(dx, dy) || 1;
+        p.vx += dx / distance * 1500 * dt;
+        p.vy += dy / distance * 1500 * dt;
+        p.vx = clamp(p.vx, -920, 920);
+        p.vy = clamp(p.vy, -520, 520);
+        if (distance < 34) {
+          projectiles.splice(i, 1);
+          continue;
+        }
+      }
+    }
+    if (p.type === "phantom" && p.target && p.target.respawnTimer <= 0) {
+      const dx = p.target.x - p.x;
+      const dy = p.target.y - 28 - p.y;
+      const distance = Math.hypot(dx, dy) || 1;
+      p.vx += dx / distance * 1100 * dt;
+      p.vy += dy / distance * 1100 * dt;
+      p.vx = clamp(p.vx, -760, 760);
+      p.vy = clamp(p.vy, -520, 520);
+    }
+    const gravity = p.gravity ?? (p.type === "poison" || p.type === "venomBlob" ? 310 : p.type === "mine" ? 900 : 40);
+    p.vy += gravity * dt;
+
+    if (handleProjectileDefenses(p)) {
+      projectiles.splice(i, 1);
+      continue;
+    }
 
     if (p.type === "mine") {
       for (const platform of platforms) {
@@ -1639,26 +2478,62 @@ function updateProjectiles(dt) {
       }
     }
 
-    const target = enemiesFor(p.owner).find((enemy) => enemy.respawnTimer <= 0 && circleFighterHit(p, enemy));
+    const target = enemiesFor(p.owner).find((enemy) => enemy.respawnTimer <= 0 && !(p.hit && p.hit.has(enemy)) && circleFighterHit(p, enemy));
     if (target) {
       if (p.type === "poison") {
         applyProjectileHit(p, target, p.knockX || 540, p.knockY || 260, p.poison || 3.8);
         makeCloud(p.x, p.y, p.owner);
+        applyProjectileExtras(p, target);
       } else if (p.type === "venomBlob") {
         applyProjectileHit(p, target, p.knockX || 620, p.knockY || 420, p.poison || 4.2);
         makeCloud(p.x, p.y, p.owner);
+        applyProjectileExtras(p, target);
       } else if (p.type === "mine") {
         if (p.armed > 0) continue;
         applyProjectileHit(p, target, 760, 520, 0);
         burst(p.x, p.y, p.color, 42, 5);
+        applyProjectileExtras(p, target);
       } else if (p.type === "lightning") {
-        applyProjectileHit(p, target, 650, 260, 0);
+        applyProjectileHit(p, target, p.knockX || 650, p.knockY || 260, 0);
         trail(p.x, p.y, p.color, 18);
+        applyProjectileExtras(p, target);
       } else if (p.type === "star") {
         applyProjectileHit(p, target, p.knockX || 560, p.knockY || 340, 0);
+        applyProjectileExtras(p, target);
       } else if (p.type === "wave") {
-        applyProjectileHit(p, target, 430, 210, 0);
+        applyProjectileHit(p, target, p.knockX || 430, p.knockY || 210, 0);
         target.vx *= p.drag || 0.55;
+        applyProjectileExtras(p, target);
+      } else if (p.type === "chakram") {
+        if (!p.hit) p.hit = new Set();
+        p.hit.add(target);
+        applyProjectileHit(p, target, p.knockX || 480, p.knockY || 320, 0);
+        setDebuff(target, { slow: 0.6, slowFactor: 0.7 });
+        p.age = Math.max(p.age || 0, 0.5);
+        continue;
+      } else if (p.type === "feather") {
+        applyProjectileHit(p, target, p.knockX || 360, p.knockY || 240, 0);
+        setDebuff(target, { root: p.root || 0.85 });
+      } else if (p.type === "glitch") {
+        applyProjectileHit(p, target, 420, 280, 0);
+        const roll = Math.random();
+        setDebuff(target, roll < 0.34 ? { silence: 1.4 } : roll < 0.67 ? { slow: 1.6, slowFactor: 0.42 } : { armorBreak: 1.8 });
+        burst(p.x, p.y, p.color, 36, 4.4);
+      } else if (p.type === "sleepWave") {
+        applyProjectileHit(p, target, 260, 140, 0);
+        setDebuff(target, { sleep: 1.1, slow: 1.4, slowFactor: 0.25 });
+      } else if (p.type === "dataMeteor") {
+        applyProjectileHit(p, target, 660, 520, 0);
+        setDebuff(target, { silence: 1.8, burn: 1.4 });
+        burst(p.x, p.y, p.color, 48, 5.5);
+      } else if (p.type === "shrapnel" || p.type === "boulder") {
+        applyProjectileHit(p, target, p.type === "boulder" ? 740 : 520, p.type === "boulder" ? 560 : 310, 0);
+        setDebuff(target, { burn: p.burn || 1.4 });
+        burst(p.x, p.y, p.color, p.type === "boulder" ? 52 : 26, 4.8);
+      } else if (p.type === "phantom") {
+        applyProjectileHit(p, target, 280, 180, 0);
+        target.ultimateMeter = Math.max(0, target.ultimateMeter - 10);
+        setDebuff(target, { slow: 0.8, slowFactor: 0.65 });
       }
       projectiles.splice(i, 1);
       continue;
@@ -1682,6 +2557,19 @@ function applyProjectileHit(projectile, defender, kbX, kbY, poisonTime) {
     character: projectile.owner.character
   };
   applyHit(fakeAttacker, defender, projectile.damage, kbX, kbY, poisonTime);
+}
+
+function applyProjectileExtras(projectile, defender) {
+  if (projectile.extraStun) {
+    defender.stun = Math.max(defender.stun, projectile.extraStun);
+  }
+  if (projectile.pull) {
+    const pullDirection = Math.sign(projectile.owner.x - defender.x || projectile.owner.facing || 1);
+    defender.vx += pullDirection * projectile.pull;
+  }
+  if (projectile.cloud && projectile.type !== "poison" && projectile.type !== "venomBlob") {
+    makeCloud(projectile.x, projectile.y, projectile.owner);
+  }
 }
 
 function makeCloud(x, y, owner) {
@@ -1741,6 +2629,20 @@ function checkBlastZones(f) {
       f.speedMode = 0;
       f.forceField = 0;
       f.fieldRadius = 0;
+      f.rootTimer = 0;
+      f.slowTimer = 0;
+      f.armorBreak = 0;
+      f.silence = 0;
+      f.reverseControls = 0;
+      f.sleep = 0;
+      f.burn = 0;
+      f.phase = 0;
+      f.shadowHidden = 0;
+      f.coralArmor = 0;
+      f.cometShield = 0;
+      f.refractionBarrier = 0;
+      f.bladeTornado = 0;
+      f.tracking = 0;
       f.respawnTimer = 0.8;
       f.invuln = 1.8;
       f.stun = 0;
@@ -1781,6 +2683,20 @@ function checkStoryDefeat(f) {
         f.vy = 0;
         f.damage = 0;
         f.poison = 0;
+        f.rootTimer = 0;
+        f.slowTimer = 0;
+        f.armorBreak = 0;
+        f.silence = 0;
+        f.reverseControls = 0;
+        f.sleep = 0;
+        f.burn = 0;
+        f.phase = 0;
+        f.shadowHidden = 0;
+        f.coralArmor = 0;
+        f.cometShield = 0;
+        f.refractionBarrier = 0;
+        f.bladeTornado = 0;
+        f.tracking = 0;
         f.respawnTimer = 0.9;
         f.invuln = 1.8;
       }
@@ -1891,6 +2807,7 @@ function draw() {
   } else {
     drawArena();
     drawArenaForeground();
+    drawArenaEffects();
     drawClouds();
     drawProjectiles();
     drawParticles();
@@ -2175,6 +3092,122 @@ function drawPlatform(platform) {
   ctx.restore();
 }
 
+function drawArenaEffects() {
+  for (const e of arenaEffects) {
+    const color = e.color || e.owner?.character.palette.trim || "#ffffff";
+    const alpha = clamp(e.life / Math.max(e.life + e.age, 0.001), 0.12, 1);
+    ctx.save();
+    ctx.globalCompositeOperation = "screen";
+    ctx.shadowBlur = 28;
+    ctx.shadowColor = color;
+    if (e.type === "darkness") {
+      ctx.globalCompositeOperation = "source-over";
+      ctx.globalAlpha = 0.72 * alpha;
+      ctx.fillStyle = "#020207";
+      ctx.fillRect(-40, -40, WIDTH + 80, HEIGHT + 80);
+      ctx.globalCompositeOperation = "screen";
+      ctx.globalAlpha = 0.5;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 3;
+      for (let i = 0; i < 7; i += 1) {
+        ctx.beginPath();
+        ctx.moveTo(rand(100, WIDTH - 100), rand(120, FLOOR_Y - 50));
+        ctx.lineTo(rand(100, WIDTH - 100), rand(120, FLOOR_Y - 50));
+        ctx.stroke();
+      }
+    } else if (e.type === "fireTrail") {
+      const grad = ctx.createLinearGradient(e.x1, e.y, e.x2, e.y);
+      grad.addColorStop(0, rgba(color, 0));
+      grad.addColorStop(0.45, rgba(color, 0.55 * alpha));
+      grad.addColorStop(1, rgba("#ffed9a", 0.25 * alpha));
+      ctx.strokeStyle = grad;
+      ctx.lineWidth = e.h;
+      ctx.beginPath();
+      ctx.moveTo(e.x1, e.y);
+      ctx.lineTo(e.x2, e.y);
+      ctx.stroke();
+    } else if (e.type === "clone" || e.type === "windClone") {
+      ctx.globalAlpha = 0.34 + Math.sin(globalTime * 8) * 0.08;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.ellipse(e.x, e.y - 12, e.r * 0.42, e.r * 0.86, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(e.x, e.y - 62, e.r * 0.24, 0, Math.PI * 2);
+      ctx.stroke();
+    } else if (e.type === "basaltWall") {
+      ctx.globalCompositeOperation = "source-over";
+      const grad = ctx.createLinearGradient(e.x, e.y - e.h, e.x, e.y);
+      grad.addColorStop(0, rgba("#ff7547", 0.95));
+      grad.addColorStop(0.28, "#211418");
+      grad.addColorStop(1, "#070508");
+      ctx.fillStyle = grad;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 4;
+      roundRect(e.x - e.w / 2, e.y - e.h, e.w, e.h, 10);
+      ctx.fill();
+      ctx.stroke();
+    } else if (e.type === "iceDomain" || e.type === "glitchZone" || e.type === "lotusBloom" || e.type === "auroraStorm" || e.type === "fissures" || e.type === "categoryNine" || e.type === "rift") {
+      const r = e.r * (0.92 + Math.sin(globalTime * 3.5) * 0.035);
+      const grad = ctx.createRadialGradient(e.x, e.y, 10, e.x, e.y, r);
+      grad.addColorStop(0, rgba(color, e.type === "lotusBloom" ? 0.36 : 0.22));
+      grad.addColorStop(0.62, rgba(color, 0.1));
+      grad.addColorStop(1, rgba(color, 0));
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(e.x, e.y, r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = rgba(color, 0.45);
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.arc(e.x, e.y, r * 0.52, globalTime * 1.7, globalTime * 1.7 + Math.PI * 1.4);
+      ctx.stroke();
+    } else if (e.type === "orbitalLaser") {
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 22;
+      ctx.beginPath();
+      ctx.moveTo(e.x, 54);
+      ctx.lineTo(e.x, FLOOR_Y + 20);
+      ctx.stroke();
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 6;
+      ctx.stroke();
+    } else if (e.type === "geyser") {
+      ctx.fillStyle = rgba(color, 0.3 * alpha);
+      ctx.beginPath();
+      ctx.ellipse(e.x, FLOOR_Y - 86, e.r * 0.55, 130, 0, 0, Math.PI * 2);
+      ctx.fill();
+    } else if (e.type === "groundEruption" || e.type === "spikeFlash") {
+      ctx.fillStyle = rgba(color, 0.42 * alpha);
+      ctx.beginPath();
+      ctx.moveTo(e.x - e.r * 0.45, FLOOR_Y);
+      ctx.lineTo(e.x, FLOOR_Y - e.r * 1.35);
+      ctx.lineTo(e.x + e.r * 0.45, FLOOR_Y);
+      ctx.closePath();
+      ctx.fill();
+    } else if (e.type === "delayedExplosion" || e.type === "afterimageBomb" || e.type === "oneShot" || e.type === "slashFlash" || e.type === "lightningStrike" || e.type === "cometShield" || e.type === "coralArmor" || e.type === "phaseAura" || e.type === "lavaPool" || e.type === "magmaFortress" || e.type === "tornado" || e.type === "refractionBarrier") {
+      const r = e.r * (0.85 + Math.sin(globalTime * 9) * 0.08);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = e.type === "lightningStrike" ? 8 : 4;
+      ctx.beginPath();
+      ctx.arc(e.x, e.y, r, globalTime * 2, globalTime * 2 + Math.PI * 1.65);
+      ctx.stroke();
+      ctx.fillStyle = rgba(color, 0.14 * alpha);
+      ctx.beginPath();
+      ctx.arc(e.x, e.y, r, 0, Math.PI * 2);
+      ctx.fill();
+      if (e.type === "lightningStrike") {
+        ctx.beginPath();
+        ctx.moveTo(e.x, 80);
+        ctx.lineTo(e.x + rand(-16, 16), e.y);
+        ctx.stroke();
+      }
+    }
+    ctx.restore();
+  }
+}
+
 function drawClouds() {
   for (const cloud of clouds) {
     const alpha = clamp(cloud.life / 3.2, 0, 1);
@@ -2213,7 +3246,71 @@ function drawProjectiles() {
     ctx.translate(p.x, p.y);
     ctx.shadowBlur = p.type === "mine" ? 26 : 18;
     ctx.shadowColor = p.color;
-    if (p.type === "star") {
+    if (p.type === "feather") {
+      ctx.rotate(Math.atan2(p.vy, p.vx));
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.moveTo(28, 0);
+      ctx.lineTo(-20, -8);
+      ctx.lineTo(-8, 0);
+      ctx.lineTo(-20, 8);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    } else if (p.type === "glitch" || p.type === "dataMeteor") {
+      ctx.rotate(globalTime * 10);
+      ctx.fillStyle = p.color;
+      for (let i = 0; i < 5; i += 1) {
+        ctx.globalAlpha = 0.75;
+        ctx.fillRect(rand(-p.r, p.r), rand(-p.r, p.r), rand(6, 16), rand(4, 13));
+      }
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(-p.r, -p.r, p.r * 2, p.r * 2);
+    } else if (p.type === "chakram") {
+      ctx.rotate(globalTime * 14);
+      ctx.strokeStyle = p.color;
+      ctx.lineWidth = 7;
+      ctx.beginPath();
+      ctx.arc(0, 0, p.r, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(0, 0, p.r * 0.55, 0, Math.PI * 2);
+      ctx.stroke();
+    } else if (p.type === "sleepWave") {
+      ctx.strokeStyle = p.color;
+      ctx.lineWidth = 6;
+      for (let i = 0; i < 3; i += 1) {
+        ctx.beginPath();
+        ctx.arc(0, 0, p.r - i * 12, -0.9, 0.9);
+        ctx.stroke();
+      }
+    } else if (p.type === "phantom") {
+      ctx.globalAlpha = 0.62;
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r * 0.8, p.r * 1.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#ffffff";
+      ctx.beginPath();
+      ctx.arc(-4, -4, 3, 0, Math.PI * 2);
+      ctx.arc(5, -4, 3, 0, Math.PI * 2);
+      ctx.fill();
+    } else if (p.type === "shrapnel" || p.type === "boulder") {
+      ctx.rotate(Math.atan2(p.vy, p.vx));
+      ctx.fillStyle = p.type === "boulder" ? "#231315" : p.color;
+      ctx.strokeStyle = p.color;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      starPath(0, 0, p.r + 8, p.r * 0.58, p.type === "boulder" ? 7 : 5);
+      ctx.fill();
+      ctx.stroke();
+    } else if (p.type === "star") {
       ctx.save();
       ctx.globalAlpha = 0.35;
       ctx.strokeStyle = p.color;
@@ -2338,10 +3435,23 @@ function drawParticles() {
 
 function drawFighter(f) {
   if (!f || f.respawnTimer > 0) return;
+  if (f.shadowHidden > 0) {
+    ctx.save();
+    ctx.globalAlpha = 0.32;
+    ctx.fillStyle = f.character.palette.dark;
+    ctx.shadowBlur = 28;
+    ctx.shadowColor = f.character.palette.trim;
+    ctx.beginPath();
+    ctx.ellipse(f.x, f.y + f.h / 2 + 7, 64, 14, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+    return;
+  }
   if (f.invuln > 0 && Math.floor(globalTime * 18) % 2 === 0) return;
 
   ctx.save();
   ctx.translate(f.x, f.y);
+  if (f.phase > 0) ctx.globalAlpha = 0.45 + Math.sin(globalTime * 16) * 0.12;
 
   ctx.save();
   ctx.globalAlpha = 0.5;

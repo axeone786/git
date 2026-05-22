@@ -12,7 +12,7 @@ This project has two playable versions:
 Open `index.html` in Chrome, Safari, Edge, or VS Code Live Server.
 
 The browser version now has 25 fighters total: the original 5 plus 20 new characters. Fighters have varied speed, air, power, range, defense, control, and ultimate-charge stats.
-Every fighter has a named signature attack and named ultimate. See `MOVES.md` for the full roster list.
+Every fighter has a mechanically different signature attack and ultimate: poison clouds, mine loops, overdrives, force fields, lightning storms, heavy armored hits, pulls, lifts, waves, and radial barrages all behave differently in-game. See `MOVES.md` for the full roster list.
 Story Mode adds Conquest, a boss whose arena has no falling and sends three one-life fighters at you at once.
 
 ## Python Version
